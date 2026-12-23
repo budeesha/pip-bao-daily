@@ -1,7 +1,7 @@
 name: Render an episode
 on:
   push:
-    branches: ['claude/**']
+    branches: ['claude/**', '!claude/3d-**']   # 3D branches use render-3d.yml
     paths: [episode.json]
 permissions:
   contents: write
