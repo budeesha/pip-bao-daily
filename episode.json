@@ -142,8 +142,17 @@
     "bottom": "Independent since Dec 12, 1963",
     "flag_colors": [
      "#111111",
+     "#FFFFFF",
      "#BB0000",
+     "#FFFFFF",
      "#006600"
+    ],
+    "flag_widths": [
+     6,
+     1,
+     6,
+     1,
+     6
     ]
    }
   },
