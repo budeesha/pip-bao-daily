@@ -1,44 +1,90 @@
+# Makes the 3D episode in episode.json. Results go to a release named run-<commit>, status.json last.
+# On a branch named claude/<episode date> a finished video also goes to video-<date>, where the owner's job takes it.
 name: Render an episode
 on:
   push:
-    branches: ['claude/**', '!claude/3d-**']   # 3D branches use render-3d.yml
+    branches: ['claude/**']
     paths: [episode.json]
 permissions:
-  contents: write
+  contents: read
 concurrency: { group: 'render-${{ github.ref }}', cancel-in-progress: true }
 jobs:
-  render:
+  sound:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
-    env:
-      ASSETS: /home/runner/pip-assets
-      WORKDIR: ${{ github.workspace }}/out
-      GH_TOKEN: ${{ github.token }}
+    timeout-minutes: 20
+    env: { ASSETS: /home/runner/pip-assets, WORKDIR: '${{ github.workspace }}/out' }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
       - uses: actions/cache@v4
-        with: { path: '/home/runner/pip-assets', key: kokoro-v1.0-int8 }
-      - name: Render
-        run: |
+        with: { path: /home/runner/pip-assets, key: pip-3d-sound-1 }
+      - run: |
           set -o pipefail
           mkdir -p "$ASSETS" "$WORKDIR"; cp episode.json "$WORKDIR/"
           {
-            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 fonts-dejavu-core >/dev/null
-            cd .claude/skills/pip-bao-daily/scripts
-            python3 check.py episode && bash setup.sh && python3 tts.py && python3 render.py plan && python3 render.py && python3 check.py video
+            (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null
+            pip install -q kokoro-onnx soundfile scipy numpy && pip install -q --no-deps tinysoundfont
+            get() { [ -s "$ASSETS/$1" ] || { curl -fsSL --retry 3 -o "$ASSETS/$1.part" "$2" && mv "$ASSETS/$1.part" "$ASSETS/$1"; }; }
+            get kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx
+            get voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+            get FluidR3_GM.sf2 https://github.com/pianobooster/fluid-soundfont/releases/download/v3.1/FluidR3_GM.sf2
+            for f in 3d/public/pip/*.js; do node --check "$f"; done
+            python3 .claude/skills/pip-bao-daily/scripts/check.py episode
+            python3 tools/photos.py fetch
+            python3 .claude/skills/pip-bao-daily/scripts/tts.py
+            python3 3d/sound/make_sound.py
           } 2>&1 | tee "$WORKDIR/log.txt"
-      - name: Publish the result
-        if: always() && !cancelled()
-        env: { RESULT: '${{ job.status }}' }
+      - uses: actions/upload-artifact@v4
+        with: { name: sound, path: "out/mix.wav\nout/log.txt\nout/post.json\nout/photos.jpg\n3d/public/photos\n3d/public/pip/timing.js", retention-days: 3 }
+  frames:
+    needs: sound
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: sound }
+      - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - run: node 3d/render/render.mjs --size 1080x1920 --part ${{ matrix.part }}/18 --out part${{ matrix.part }}.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "part${{ matrix.part }}", path: "part${{ matrix.part }}.mp4", retention-days: 1 }
+  publish:
+    needs: [sound, frames]
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', WORKDIR: '${{ github.workspace }}/out' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { merge-multiple: true, path: parts }
+      - id: join
+        if: needs.frames.result == 'success'
         run: |
-          cd "$WORKDIR"
+          set -o pipefail
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null; pip install -q --break-system-packages numpy soundfile opencv-python-headless >/dev/null 2>&1 || true
+          mkdir -p out; cp episode.json out/; cp parts/out/{log.txt,post.json} out/; cp parts/out/photos.jpg out/ || true; cd parts
+          for i in $(seq 18); do echo "file 'part$i.mp4'"; done > list.txt
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart ../out/final.mp4
+          cd ..; ffmpeg -y -loglevel error -i out/final.mp4 -vf "fps=0.5,scale=240:-1,tile=9x5" -frames:v 1 -update 1 out/sheet.jpg
+          python3 .claude/skills/pip-bao-daily/scripts/check.py video 2>&1 | tee -a out/log.txt
+      - if: always()
+        env: { RESULT: '${{ steps.join.outcome }}' }
+        run: |
+          mkdir -p out; cd out; [ "$RESULT" = success ] || RESULT=failure
           echo "{\"result\":\"$RESULT\",\"commit\":\"$GITHUB_SHA\"}" > status.json
-          files=(); for f in log.txt sheet.jpg final.mp4; do [ -f "$f" ] && files+=("$f"); done
-          if [ "$RESULT" = success ]; then
-            date=$(python3 -c 'import json; print(json.load(open("episode.json"))["date"])')
+          files=(); for f in log.txt sheet.jpg photos.jpg post.json final.mp4; do [ -f "$f" ] && files+=("$f"); done
+          date=$(python3 -c 'import json; print(json.load(open("../episode.json"))["date"])')
+          if [ "$RESULT" = success ] && [ "$GITHUB_REF_NAME" = "claude/$date" ]; then
             cp final.mp4 video.mp4
-            gh release view "video-$date" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "video-$date" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease -t "Episode $date" -n ''
-            gh release upload "video-$date" -R "$GITHUB_REPOSITORY" --clobber video.mp4
+            gh release view "video-$date" >/dev/null 2>&1 || gh release create "video-$date" --target "$GITHUB_SHA" --prerelease -t "Episode $date" -n ''
+            gh release upload "video-$date" --clobber video.mp4
           fi
-          gh release create "run-$GITHUB_SHA" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease -t "Run ${GITHUB_SHA::7}" -n '' "${files[@]}"
-          gh release upload "run-$GITHUB_SHA" -R "$GITHUB_REPOSITORY" status.json  # last, because tools/wait.sh looks for it
+          gh release create "run-$GITHUB_SHA" --target "$GITHUB_SHA" --prerelease -t "3D run ${GITHUB_SHA::7}" -n '' "${files[@]}"
+          gh release upload "run-$GITHUB_SHA" status.json   # last, because tools/wait.sh looks for it

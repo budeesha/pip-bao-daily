@@ -107,7 +107,17 @@
     "from": "ENGLAND",
     "to": "CANADA",
     "top": "· · ·  =  S",
-    "bottom": "3,440 km without a wire"
+    "bottom": "3,440 km without a wire",
+    "photo": {
+     "commons": "File:Marconi inside Cabot Tower St John's 1901.jpg",
+     "caption": "Marconi, 1901",
+     "shape": 1.1,
+     "focus": [
+      0.12,
+      0.5
+     ],
+     "pip": "right"
+    }
    }
   },
   {
@@ -120,7 +130,16 @@
     "palette": "purple",
     "icon": "mic",
     "top": "Born Dec 12, 1915",
-    "bottom": "Hoboken, New Jersey"
+    "bottom": "Hoboken, New Jersey",
+    "photo": {
+     "commons": "File:Frank Sinatra by Gottlieb c1947- 2 (cropped).jpg",
+     "caption": "Frank Sinatra",
+     "shape": 1.0,
+     "focus": [
+      0.5,
+      0.3
+     ]
+    }
    }
   },
   {
@@ -142,9 +161,28 @@
     "bottom": "Independent since Dec 12, 1963",
     "flag_colors": [
      "#111111",
+     "#FFFFFF",
      "#BB0000",
+     "#FFFFFF",
      "#006600"
-    ]
+    ],
+    "flag_widths": [
+     6,
+     1,
+     6,
+     1,
+     6
+    ],
+    "photo": {
+     "commons": "File:Skyline of Nairobi 06.jpg",
+     "caption": "Nairobi, Kenya",
+     "shape": 1.2,
+     "focus": [
+      0.1,
+      0.6
+     ],
+     "pip": "right"
+    }
    }
   },
   {
@@ -159,7 +197,17 @@
     "number": 195,
     "top": "PARIS AGREEMENT · 2015",
     "mid": "countries signed up",
-    "bottom": "to fight climate change"
+    "bottom": "to fight climate change",
+    "photo": {
+     "commons": "File:Adoption of the Paris Agreement (23677269226).jpg",
+     "caption": "Paris, Dec 12, 2015",
+     "shape": 1.2,
+     "focus": [
+      0.65,
+      0.5
+     ],
+     "when": "last"
+    }
    }
   },
   {
@@ -174,7 +222,17 @@
     "number": 13000000,
     "top": "Feast of Our Lady of Guadalupe",
     "mid": "pilgrims in two days (2025)",
-    "bottom": "Basilica of Guadalupe, Mexico City"
+    "bottom": "Basilica of Guadalupe, Mexico City",
+    "photo": {
+     "commons": "File:Mexico City Basilica of Our Lady of Guadalupe.jpg",
+     "caption": "Guadalupe Basilica",
+     "shape": 1.15,
+     "focus": [
+      0.95,
+      0.4
+     ],
+     "when": "last"
+    }
    }
   },
   {

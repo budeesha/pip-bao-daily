@@ -28,7 +28,7 @@
     if (i === 0) return shot('open', a, b);
     if (scene && l.who === 'pip' && d > 3.2) {
       var m = a + (fresh ? Math.min(2.7, d * 0.42) : 1.5), e = d > 8 ? b - 1.7 : b;
-      shot(fresh ? 'desk' : 'single', a, m); if (scene.photo) { var late = scene.photo.when === 'last', mid = lerp(m, e, late ? 0.48 : 0.52); shot(late ? 'world' : 'photo', m, mid); shot(late ? 'photo' : 'world', mid, e); } else shot('world', m, e); if (e < b) shot('single', e, b, { host: 'bao', react: true }); return;
+      shot(fresh ? 'desk' : 'single', a, m); if (scene.photo && e - m < 2.6) shot('photo', m, e); else if (scene.photo) { var late = scene.photo.when === 'last', mid = lerp(m, e, late ? 0.48 : 0.52); shot(late ? 'world' : 'photo', m, mid); shot(late ? 'photo' : 'world', mid, e); } else shot('world', m, e); if (e < b) shot('single', e, b, { host: 'bao', react: true }); return;
     }
     if (i === n - 2) return shot('both', a, b);
     shot(l.who === 'bao' && l.card && l.card % 3 === 0 ? 'both' : 'single', a, b);
@@ -89,7 +89,7 @@
   }
   function wrap(text, size, max) { font(size); var all = [], cur = ''; text.split(' ').forEach(function (w) { var x = (cur + ' ' + w).trim(); if (cur && ctx.measureText(x).width > max) { all.push(cur); cur = w; } else cur = x; }); all.push(cur); return all; }
   function where(v) { v = v.clone().project(camera); return [(v.x + 1) * 360, (1 - v.y) * 640]; }
-  function number(p, u) { var k = ease(u, 0.3, 1.9), v = Math.floor((+p.number || 0) * k + 1e-6); return (p.prefix || '') + (p.commas === false ? v : v.toLocaleString('en-US')) + (p.suffix || ''); }
+  function number(p, u, len) { var k = ease(u, 0.3, Math.max(0.8, Math.min(1.9, len - 0.6))), v = Math.floor((+p.number || 0) * k + 1e-6); return (p.prefix || '') + (p.commas === false ? v : v.toLocaleString('en-US')) + (p.suffix || ''); }
 
   function words(t, s, w) {
     ctx.save(); ctx.scale(W / 720, HT / 1280);
@@ -102,8 +102,8 @@
     } else if (s.kind === 'world') {
       label([p.top || (w.template === 'calendar' ? S.title[1] : c.title)], 360, 142, 64, pop(u, 0.12), null, '#FFD93B', 640);
       if (p.bottom) label(wrap(p.bottom, 34, 560), 360, 228, 34, pop(u, 0.45), '#FFFDF6', '#3B2413', 600);
-      if (w.template === 'counter') { label([number(p, u)], 360, 850, 124, pop(u, 0.25), null, '#FFD93B', 620); label([p.mid || ''], 360, 936, 38, pop(u, 0.6), null, '#FFFFFF', 640); }
-      else if (w.template === 'then_now') { var k = ease(u, 0.2, 2), y = Math.round(lerp(+p.then, +p.now, k)); label([String(y)], 360, 850, 124, pop(u, 0.15), null, '#FFD93B'); label([p.show_years_ago === false ? p.mid || '' : (p.now - p.then) + ' years ago'], 360, 936, 38, pop(u, 1.2), null, '#FFFFFF', 640); }
+      if (w.template === 'counter') { label([number(p, u, s.b - s.a)], 360, 850, 124, pop(u, 0.25), null, '#FFD93B', 620); label([p.mid || ''], 360, 936, 38, pop(u, 0.6), null, '#FFFFFF', 640); }
+      else if (w.template === 'then_now') { var k = ease(u, 0.2, Math.max(0.8, Math.min(2, s.b - s.a - 0.6))), y = Math.round(lerp(+p.now, +p.then, k)); label([String(y)], 360, 850, 124, pop(u, 0.15), null, '#FFD93B'); label([p.show_years_ago === false ? p.mid || '' : (p.now - p.then) + ' years ago'], 360, 936, 38, pop(u, 1.2), null, '#FFFFFF', 640); }
       else if (w.template === 'travel_arc') { [[p.to, V(-0.92, -0.62, 0.9)], [p.from, V(0.95, -0.55, -1.9)]].forEach(function (q) { var a = where(q[1]); label([q[0] || ''], Math.max(130, Math.min(590, a[0])), Math.min(925, a[1]), 32, pop(u, 0.3), '#1FA6A0', '#FFFFFF', 230); }); }
       else if (p.mid) label([p.mid], 360, 890, 84, pop(u, 0.4), null, '#FFFFFF', 600);
     } else if (s.kind === 'open' || s.line === 1) { label(S.title, 360, 188, 84, pop(t, -1) * (1 + 0.02 * sin(t * 5)), null, '#FFD93B', 660); if (t < L[1].at) for (i = 0; i < 3; i++) { var z = (t * 0.7 + i / 3) % 1, a = where(V(HX - 0.05 + z * 0.35, 2.2 + z * 0.5, 0.2)); ctx.globalAlpha = sin(z * Math.PI); label(['z'], a[0], a[1], 34 + z * 44, 1, null, '#FFFFFF'); ctx.globalAlpha = 1; } }

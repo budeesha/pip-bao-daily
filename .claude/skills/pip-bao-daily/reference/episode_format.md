@@ -20,9 +20,9 @@ One file describes the whole episode. `example_episode.json` (December 12) is a 
   facts Bao is respectful (surprise or quiet approval, not a joke about the subject).
 - `say` lets the voice read something different from the caption (e.g. caption "1901", say "nineteen oh one" only
   if Kokoro misreads it; normally leave it out).
-- `clip` asks for a pose for that line: `surprised`, `yawn`, `wave`, `react`, `listen`, `sip` (Bao only). Any other
-  value, or none, is the normal talking pose. The mouth always follows the voice.
-- Total speech should land between 50 and 65 seconds (render.py `plan` prints the total).
+- `clip` asks for a pose for that line: `surprised` or `yawn` (Bao), `wave` (Pip). None is the normal talking pose. Bao sips
+  coffee and falls asleep by himself. The mouth always follows the voice.
+- Total speech should land between 50 and 65 seconds (the log prints the total length).
 
 ## cards
 `{"n": "1", "year": "1901", "title": "First radio signal across the Atlantic", "color": "#29B6F6", "scene": {...}, "icon": "optional"}`
@@ -31,11 +31,13 @@ One file describes the whole episode. `example_episode.json` (December 12) is a 
 - Use a different `color` and scene `palette` for every fact.
 - Title ≤ 6 words. Years for recurring days: "EVERY YEAR".
 
-## scene templates (B-roll shown while Pip keeps talking)
-All text keys are optional: `top` (y≈330), `mid` (y≈1330-1400), `bottom` (y≈1770). Keep each under ~30 characters.
+## scene templates (the floating island shown while Pip keeps talking)
+Text keys: `top` (big yellow, at most 22 characters), `bottom` (small label under it, at most 40), `mid` (low on the screen, at
+most 24; with `counter` it says what the number is).
 Palettes: night, purple, forest, ocean, wine, sunset, space, gold, teal, rose.
 Icons: radio, music, mic, globe, rocket, book, trophy, bulb, star, heart, flower, building, plane, film, atom, ball,
-crown, paw, cake, flag (+ `flag_colors`: list of stripe colours top to bottom), calendar (+ `month`, `day`).
+crown, paw, cake, flag (+ `flag_colors`: list of stripe colours top to bottom, and optional `flag_widths`: how thick each
+stripe is, such as [6, 1, 6]), calendar (+ `month`, `day`).
 
 | template | use for | extra keys |
 |---|---|---|
@@ -46,8 +48,17 @@ crown, paw, cake, flag (+ `flag_colors`: list of stripe colours top to bottom), 
 | `celebration` | holidays, independence, festivals | `colors` (firework colours), `icon`, `flag_colors`, `palette` |
 | `then_now` | "N years ago" anniversaries | `then` (year), `now` (this year), `icon`, `palette` |
 
-Never draw a real person's likeness: for a famous birthday use an object icon (mic, film, book, trophy, ball…).
-Use flags only with their real stripe colours, or don't use a flag.
+Icons are never a real person: for a famous birthday use an object (mic, film, book, trophy, ball…).
+Use `flag` only for flags made of plain horizontal stripes, in their real colours (Kenya is fine without its shield). For the US flag use a photo or `star`.
+
+## photo (optional, inside a fact's `scene`)
+`"photo": {"commons": "File:Frank Sinatra by Gottlieb c1947- 2 (cropped).jpg", "caption": "Frank Sinatra", "shape": 1.0, "focus": [0.5, 0.3]}`
+- `commons`: the exact file name on Wikimedia Commons, starting with `File:`. SKILL.md has the rules for choosing it.
+- `caption`: what it shows, at most 24 characters. Say when or where if that helps: "Marconi, 1901".
+- `shape`: width divided by height of the frame, 0.85 to 1.35 (default: near the photo's own shape). The photo is cropped to it.
+- `focus`: which part to keep, [left to right, top to bottom] from 0 to 1 (default [0.5, 0.5]).
+- `pip`: "right" puts Pip at the lower right corner, for a photo with something important at the lower left (default left).
+- `when`: "last" shows the 3D object first and the photo after it. Use it with `counter`, or when the photo fits the end of the line.
 
 ## youtube
 - `title` ≤ 70 characters, ends with `#shorts`, e.g. "5 Things About December 12 🐧🐼 #shorts".

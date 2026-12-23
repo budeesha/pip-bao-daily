@@ -10,15 +10,9 @@ if sys.argv[1] == "episode":
     if {L.get("card", 0) for L in ep["lines"]} != set(range(7)): bad.append("every card needs at least one line")
     if not ep.get("sources") or len(ep["sources"]) < 5: bad.append("every fact needs a source")
     y = ep["youtube"]
-    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), *[".."] * 4, "3d", "public", "photos")
-    for c in ep["cards"]:  # real photos: only free licences, and the photographer named when the licence asks for it
+    for c in ep["cards"]:  # tools/photos.py checks the licence itself
         ph = (c.get("scene") or {}).get("photo")
-        if not ph: continue
-        if not os.path.isfile(os.path.join(here, ph["file"])): bad.append("photo file missing: " + ph["file"])
-        lic = ph.get("license", "")
-        if lic not in ("Public domain", "CC0") and not (lic.startswith("CC BY ") and lic[6:] in ("2.0", "2.5", "3.0", "4.0")): bad.append("photo licence not allowed: " + lic)
-        if not ph.get("source", "").startswith("https://") or not ph.get("caption"): bad.append("a photo needs a source and a caption")
-        if lic.startswith("CC BY") and (not ph.get("credit") or ph["source"] not in y["description"]): bad.append("a CC BY photo needs its credit in the video and the description")
+        if ph and (not ph.get("commons", "").startswith("File:") or not 1 <= len(ph.get("caption", "")) <= 24): bad.append("a photo needs its Commons file name (File:...) and a caption of at most 24 characters")
     if not 1 <= len(y["title"]) <= 70 or set("<>") & set(y["title"] + y["description"]): bad.append("the title or description breaks a limit")
 else:
     f = os.path.join(WD, "final.mp4")
