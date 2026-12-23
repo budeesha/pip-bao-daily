@@ -71,7 +71,7 @@
     var w = world(s.card), u = t - s.a, k = u / Math.max(4, s.b - s.a), trip = w.template === 'travel_arc'; for (var c in worlds) worlds[c].group.visible = +c === s.card; w.update(u, t);
     guide.group.scale.set(1.2, 1.16, 1.2).multiplyScalar(trip ? 0.6 : 0.72); guide.group.position.set(w.pipAt[0], 0, w.pipAt[2]); guide.group.floor = 0; guide.group.rotation.y = trip ? 0.1 : 0.28;
     guide.pose({ t: t, talk: talking('pip', t) * 0.8, open: mouth('pip', t), look: 0.3, point: 0.75, cheer: during(u, 0, 0.45) });
-    var a = lerp(-0.2, 0.16, k); see([sin(a) * 9.6, lerp(2.5, 2.9, k), Math.cos(a) * (9.9 - 0.7 * k)], trip ? [0, 0.3, 0] : [0, w.template === 'icon_hero' || w.template === 'calendar' ? 0.8 : 0.5, 0]);
+    var a = trip ? lerp(-0.06, 0.05, k) : lerp(-0.2, 0.16, k); see([sin(a) * 9.6, lerp(2.5, 2.9, k), Math.cos(a) * (9.9 - 0.7 * k)], trip ? [0, 0.3, 0] : [0, w.template === 'icon_hero' || w.template === 'calendar' ? 0.8 : 0.5, 0]);
     return w;
   }
 
@@ -103,7 +103,7 @@
       else if (w.template === 'travel_arc') { [[p.to, V(-0.92, -0.62, 0.9)], [p.from, V(0.95, -0.55, -1.9)]].forEach(function (q) { var a = where(q[1]); label([q[0] || ''], Math.max(130, Math.min(590, a[0])), Math.min(925, a[1]), 32, pop(u, 0.3), '#1FA6A0', '#FFFFFF', 230); }); }
       else if (p.mid) label([p.mid], 360, 890, 84, pop(u, 0.4), null, '#FFFFFF', 600);
     } else if (s.kind === 'open' || s.line === 1) { label(S.title, 360, 188, 84, pop(t, -1) * (1 + 0.02 * sin(t * 5)), null, '#FFD93B', 660); if (t < L[1].at) for (i = 0; i < 3; i++) { var z = (t * 0.7 + i / 3) % 1, a = where(V(HX - 0.05 + z * 0.35, 2.2 + z * 0.5, 0.2)); ctx.globalAlpha = sin(z * Math.PI); label(['z'], a[0], a[1], 34 + z * 44, 1, null, '#FFFFFF'); ctx.globalAlpha = 1; } }
-    else if (s.card === CARDS.length - 1) label(wrap(c.title.toUpperCase(), 60, 620), 360, 170, 60, pop(t, first.at, 0.4), null, '#FFD93B', 640);
+    else if (s.card === CARDS.length - 1) { var end = wrap(c.title.toUpperCase(), 60, 640), many = end.length > 2; if (many) end = wrap(c.title.toUpperCase(), 50, 660); label(end, 360, many ? 164 : 170, many ? 50 : 60, pop(t, first.at, 0.4), null, '#FFD93B', 660); }
     else if (s.card && c.title) {
       var g = pop(t, first.at - 0.05, 0.4), lines = wrap(c.title, 42, 540); if (c.n) label([c.n + '  ·  ' + c.year], 360, 118, 36, g, c.color, '#FFFFFF'); label(lines, 360, (c.n ? 172 : 128) + lines.length * 25, 42, pop(t, first.at + 0.08, 0.4), '#FFFDF6', '#3B2413', 600);
     }
