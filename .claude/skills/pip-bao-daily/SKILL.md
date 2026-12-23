@@ -74,7 +74,7 @@ Rules for every photo:
 - No AI-made pictures, drawings presented as photos, logos, posters, film stills, or pictures with a watermark.
 - Clear and bright enough to read on a phone in 2 seconds, with one main subject.
 
-## 4. Render on GitHub (10 to 25 min)
+## 4. Render on GitHub (10 to 60 min)
 
 ```bash
 export WORKDIR=.; python3 .claude/skills/pip-bao-daily/scripts/check.py episode
