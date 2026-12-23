@@ -9,7 +9,7 @@ A ~60-second vertical Short. Pip (an excited plush penguin) tells five verified 
 sleepy plush panda with a coffee mug) answers each with a dry one-liner. Both hosts are drawn and animated in code by
 `scripts/characters.py` (soft plush look: shaded felt, seams, button eyes, fabric fuzz) in a cozy podcast studio, with
 mouths synced to the voice. No AI video and no clip files. On top: Kokoro voices, animated B-roll scenes, captions,
-fact cards and a light music bed. Each run makes the episode for the run's own date.
+fact cards and a light music bed. Each run makes the episode for the next 7:00 am US Eastern posting time.
 
 **Audience: the United States.** Facts, wording, spelling and posting time are chosen for US viewers.
 
