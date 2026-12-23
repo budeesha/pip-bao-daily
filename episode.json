@@ -1,82 +1,82 @@
 {
- "date": "2026-12-12",
- "slug": "pip-bao-2026-12-12",
+ "date": "2026-12-24",
+ "slug": "pip-bao-2026-12-24",
  "lines": [
   {
    "who": "pip",
-   "text": "Psst! Bao! Do you know what today is?",
+   "text": "Bao! Wake up! It's Christmas Eve!",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Saturday. Go away.",
+   "text": "Is it morning? Then no.",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "It's December twelfth! Twelve, twelve! Here are five things that make it special!",
+   "text": "It's December twenty-fourth! Here are five things that make today magical!",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1901, Marconi heard the first radio signal ever sent across the Atlantic. Just three tiny beeps, the letter S in Morse code.",
+   "text": "Number one! In 1955, a child calling Santa reached a military base by mistake. The colonel played along, and they still track Santa every Christmas Eve!",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Three beeps? Sounds like my microwave.",
+   "text": "Best wrong number ever.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Frank Sinatra was born on this day in 1915, in Hoboken, New Jersey.",
+   "text": "Number two! Movie star Ava Gardner was born on this day in 1922, in a tiny farm town in North Carolina.",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Fine. He can sing me back to sleep.",
+   "text": "From the farm to Hollywood. Nice.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! In 1963, Kenya became independent. Kenyans celebrate Jamhuri Day today!",
+   "text": "Number three! It's National Eggnog Day! That's milk, cream, sugar, eggs and spices.",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Okay. That's actually great.",
+   "text": "Does it come with coffee?",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! In 2015, 195 countries adopted the Paris Agreement to fight climate change.",
+   "text": "Number four! In 1818, Silent Night was sung for the very first time, in a small church in Austria, with just a guitar.",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "Good. Pandas like it cool.",
+   "text": "A quiet song. My favorite kind.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! It's the Feast of Our Lady of Guadalupe. Last year, nearly 13 million pilgrims visited her basilica in Mexico City in just two days.",
+   "text": "Number five! On Christmas Eve 1968, Apollo 8 astronauts became the first humans to orbit the Moon. And they took this photo of Earth!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "Thirteen million?! Fine. Today is pretty special.",
+   "text": "Wow. That's our home?!",
    "card": 5,
    "clip": "surprised"
   },
   {
    "who": "pip",
-   "text": "Told you! Follow for more amazing days!",
+   "text": "It sure is! Follow for more amazing days!",
    "card": 6,
    "clip": "wave"
   },
   {
    "who": "bao",
-   "text": "Wake me up tomorrow.",
+   "text": "Merry Christmas. Good night.",
    "card": 6,
    "clip": "yawn"
   }
@@ -84,152 +84,122 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 12",
+   "year": "DEC 24",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
     "month": "DEC",
-    "day": "12",
+    "day": "24",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1901",
-   "title": "First radio signal across the Atlantic",
-   "color": "#29B6F6",
+   "year": "1955",
+   "title": "A wrong number finds Santa",
+   "color": "#E53935",
    "scene": {
-    "template": "travel_arc",
-    "palette": "night",
-    "icon_from": "radio",
-    "icon_to": "radio",
-    "from": "ENGLAND",
-    "to": "CANADA",
-    "top": "· · ·  =  S",
-    "bottom": "3,440 km without a wire",
-    "photo": {
-     "commons": "File:Marconi inside Cabot Tower St John's 1901.jpg",
-     "caption": "Marconi, 1901",
-     "shape": 1.1,
-     "focus": [
-      0.12,
-      0.5
-     ],
-     "pip": "right"
-    }
+    "template": "then_now",
+    "palette": "wine",
+    "icon": "star",
+    "then": 1955,
+    "now": 2026,
+    "top": "Tracking Santa",
+    "bottom": "It began with one wrong number"
    }
   },
   {
    "n": "2",
-   "year": "1915",
-   "title": "Frank Sinatra is born",
+   "year": "1922",
+   "title": "Ava Gardner is born",
    "color": "#AB47BC",
    "scene": {
     "template": "icon_hero",
     "palette": "purple",
-    "icon": "mic",
-    "top": "Born Dec 12, 1915",
-    "bottom": "Hoboken, New Jersey",
+    "icon": "film",
+    "top": "Born Dec 24, 1922",
+    "bottom": "Grabtown, North Carolina",
     "photo": {
-     "commons": "File:Frank Sinatra by Gottlieb c1947- 2 (cropped).jpg",
-     "caption": "Frank Sinatra",
-     "shape": 1.0,
+     "commons": "File:Ava Gardner 1947.JPG",
+     "caption": "Ava Gardner, 1947",
+     "shape": 0.95,
      "focus": [
       0.5,
-      0.3
+      0.1
      ]
     }
    }
   },
   {
    "n": "3",
-   "year": "1963",
-   "title": "Kenya becomes independent",
-   "color": "#43A047",
+   "year": "EVERY YEAR",
+   "title": "National Eggnog Day",
+   "color": "#FFB300",
    "scene": {
     "template": "celebration",
-    "palette": "forest",
+    "palette": "gold",
+    "icon": "heart",
     "colors": [
      "#FFFFFF",
-     "#BB0000",
-     "#43A047"
+     "#E53935",
+     "#FFD54F"
     ],
-    "icon": "flag",
-    "top": "Jamhuri Day",
-    "mid": "KENYA",
-    "bottom": "Independent since Dec 12, 1963",
-    "flag_colors": [
-     "#111111",
-     "#FFFFFF",
-     "#BB0000",
-     "#FFFFFF",
-     "#006600"
-    ],
-    "flag_widths": [
-     6,
-     1,
-     6,
-     1,
-     6
-    ],
+    "top": "National Eggnog Day",
+    "mid": "CHEERS!",
+    "bottom": "Every December 24",
     "photo": {
-     "commons": "File:Skyline of Nairobi 06.jpg",
-     "caption": "Nairobi, Kenya",
-     "shape": 1.2,
+     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
+     "caption": "A glass of eggnog",
+     "shape": 1.15,
      "focus": [
-      0.1,
-      0.6
+      0.55,
+      0.5
+     ]
+    }
+   }
+  },
+  {
+   "n": "4",
+   "year": "1818",
+   "title": "First “Silent Night”",
+   "color": "#43A047",
+   "scene": {
+    "template": "icon_hero",
+    "palette": "forest",
+    "icon": "music",
+    "top": "“Silent Night”",
+    "bottom": "First sung in Oberndorf, Austria",
+    "photo": {
+     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
+     "caption": "Silent Night Chapel",
+     "shape": 1.15,
+     "focus": [
+      0.4,
+      0.5
      ],
      "pip": "right"
     }
    }
   },
   {
-   "n": "4",
-   "year": "2015",
-   "title": "Paris climate agreement adopted",
-   "color": "#26A69A",
+   "n": "5",
+   "year": "1968",
+   "title": "First humans to orbit the Moon",
+   "color": "#29B6F6",
    "scene": {
-    "template": "counter",
-    "palette": "ocean",
-    "icon": "globe",
-    "number": 195,
-    "top": "PARIS AGREEMENT · 2015",
-    "mid": "countries signed up",
-    "bottom": "to fight climate change",
+    "template": "icon_hero",
+    "palette": "space",
+    "icon": "rocket",
+    "top": "Apollo 8",
+    "bottom": "Christmas Eve 1968",
     "photo": {
-     "commons": "File:Adoption of the Paris Agreement (23677269226).jpg",
-     "caption": "Paris, Dec 12, 2015",
+     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
+     "caption": "Earthrise, Dec 24, 1968",
      "shape": 1.2,
      "focus": [
       0.65,
       0.5
-     ],
-     "when": "last"
-    }
-   }
-  },
-  {
-   "n": "5",
-   "year": "EVERY YEAR",
-   "title": "Feast of Our Lady of Guadalupe",
-   "color": "#E53935",
-   "scene": {
-    "template": "counter",
-    "palette": "wine",
-    "icon": "flower",
-    "number": 13000000,
-    "top": "Feast of Our Lady of Guadalupe",
-    "mid": "pilgrims in two days (2025)",
-    "bottom": "Basilica of Guadalupe, Mexico City",
-    "photo": {
-     "commons": "File:Mexico City Basilica of Our Lady of Guadalupe.jpg",
-     "caption": "Guadalupe Basilica",
-     "shape": 1.15,
-     "focus": [
-      0.95,
-      0.4
      ],
      "when": "last"
     }
@@ -244,14 +214,16 @@
   }
  ],
  "youtube": {
-  "title": "5 Things About December 12 📻🐧🐼 #shorts",
-  "description": "Pip and Bao on why December 12 is special: the first transatlantic radio signal (1901), Frank Sinatra's birthday (1915), Kenya's independence (1963), the Paris Agreement (2015) and the Feast of Our Lady of Guadalupe.\n\n#onthisday #history #funfacts #shorts"
+  "title": "5 Things About December 24 🎄🐧🐼 #shorts",
+  "description": "Pip and Bao on why December 24 is special: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
  },
  "sources": [
-  "https://www.arrl.org/news/radio-anniversaries-abound-in-december",
-  "https://www.biography.com/actor/frank-sinatra",
-  "https://www.history.com/this-day-in-history/december-12/kenya-declares-independence-from-britain",
-  "https://legal.un.org/avl/ha/pa/pa.html",
-  "https://www.aleteia.org/2025/12/16/our-lady-of-guadalupe-basilica-drew-record-crowd/"
+  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
+  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
+  "https://timeanddate.com/holidays/fun/eggnog-day",
+  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
+  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
+  "https://www.nasa.gov/mission/apollo-8/",
+  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
  ]
 }
