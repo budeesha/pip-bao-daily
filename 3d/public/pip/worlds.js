@@ -17,6 +17,18 @@
   }
   function tree(s, c) { var g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(0.05, 0.07, 0.35, 12), mat(0x9A6A3E), 0, 0.17, 0)); [[0, 0.52, 0, 0.26], [-0.16, 0.42, 0.05, 0.18], [0.17, 0.44, 0, 0.18], [0, 0.72, 0, 0.18]].forEach(function (p) { g.add(mesh(new THREE.SphereGeometry(p[3], 18, 14), mat(c), p[0], p[1], p[2])); }); g.scale.setScalar(s); return g; }
 
+  /** Real photo in a gold 3D frame on two posts. The photo is only cropped to the frame and slowly zoomed, never changed. */
+  H.photos = {};
+  function photoFrame(ph) {
+    var g = new THREE.Group(), img = H.photos[ph.file], ia = img.width / img.height, a = ph.shape || Math.max(0.85, Math.min(1.35, ia)), w = Math.min(2.2, 1.95 * a), h = w / a, y = 1.42, fx = (ph.focus || [0.5, 0.5])[0], fy = 1 - (ph.focus || [0.5, 0.5])[1];
+    var tex = new THREE.Texture(img); tex.encoding = THREE.sRGBEncoding; tex.anisotropy = 8; tex.needsUpdate = true;
+    var pic = mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }), 0, y, 0.085); pic.castShadow = false;
+    g.add(mesh(K.roundBox(w + 0.24, h + 0.24, 0.13, 0.05), mat(0xFFC02E, 'gloss'), 0, y, 0), mesh(K.roundBox(w + 0.09, h + 0.09, 0.04, 0.015), mat(0xFFFDF6), 0, y, 0.06), pic);
+    [-1, 1].forEach(function (s) { g.add(mesh(new THREE.CylinderGeometry(0.05, 0.06, y, 14), mat(0xA8703C), s * w * 0.36, y / 2, -0.1), mesh(new THREE.SphereGeometry(0.075, 16, 12), mat(0xFF6B8B, 'gloss'), s * (w / 2 + 0.1), y + h / 2 + 0.1, 0.06)); });
+    var rx = Math.min(1, a / ia), ry = Math.min(1, ia / a);
+    return { group: g, tick: function (t, u) { var z = 1 - 0.1 * ease(u, 0, 5), x = rx * z, v = ry * z; tex.repeat.set(x, v); tex.offset.set(K.lerp(0, 1 - x, fx), K.lerp(0, 1 - v, fy)); g.rotation.y = 0.05 * sin(t * 0.9); } };
+  }
+
   H.world = function (f, date) {
     var p = f.scene || {}, t0 = p.template || 'icon_hero', P = H.PALETTES[p.palette || (t0 === 'calendar' ? 'sunset' : 'ocean')] || H.PALETTES.ocean, g = new THREE.Group(), i, clouds = [], ticks = [], rand = K.rng(31);
     var o = { flag_colors: p.flag_colors, flag_widths: p.flag_widths, month: p.month || date.month, day: p.day || date.day };
@@ -33,6 +45,9 @@
       var trail = K.many(new THREE.SphereGeometry(1, 8, 6), new THREE.MeshBasicMaterial({ color: 0xFFF0A0, toneMapped: false }), 40); trail.castShadow = false; g.add(trail);
       var at = function (q) { return V(K.lerp(1.0, -1.02, q), 1.15 + sin(q * PI) * 0.85, K.lerp(-1.95, 0.85, q)); }; ticks.push(function (u) { for (var k = 0; k < 40; k++) { var v = at(k / 39); trail.set(k, v.x, v.y, v.z, k / 39 < u * 0.9 ? 0.017 : 0); } balls.forEach(function (b, k) { var q = (u * 0.5 - k * 0.14); b.visible = q > 0; q = q % 1; b.position.copy(at(Math.max(0, q))); b.scale.setScalar(0.4 + sin(Math.max(0, q) * PI) * 0.7); }); });
       pipAt = [-0.5, 0, 1.3]; big = 0;
+    } else if (t0 === 'photo') {
+      put(g, island(P, 1.75), 0, 0, 0); put(g, tree(0.8, 0x3FA65A), 1.5, 0, -0.7); put(g, tree(0.7, 0x57B85A), -1.5, 0, -0.6);
+      var fr = photoFrame(p.photo), side = p.photo.pip === 'right' ? 1 : -1; put(g, fr.group, 0, 0, -0.25); pipAt = [side * 0.98, 0, 0.95]; ticks.push(function (u, t) { fr.group.scale.setScalar(Math.max(1e-3, 0.6 + 0.4 * pop(u, 0, 0.45))); fr.tick(t, u); });
     } else {
       put(g, island(P, 1.75), 0, 0, 0); put(g, tree(1.05, 0x3FA65A), 1.32, 0, -0.75); put(g, tree(0.8, 0x57B85A), -1.4, 0, -0.55);
       g.add(mesh(K.lathe([[0, 0], [0.78, 0], [0.78, 0.1], [0.72, 0.13], [0, 0.13]], 48), mat(0xFFF1CF)), mesh(new THREE.TorusGeometry(0.76, 0.028, 10, 60), mat(0xFFC02E, 'metal'), 0, 0.1, 0)); g.children[g.children.length - 1].rotation.x = PI / 2;

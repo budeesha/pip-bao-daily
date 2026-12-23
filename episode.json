@@ -107,7 +107,20 @@
     "from": "ENGLAND",
     "to": "CANADA",
     "top": "· · ·  =  S",
-    "bottom": "3,440 km without a wire"
+    "bottom": "3,440 km without a wire",
+    "photo": {
+     "file": "2026-12-12/marconi.jpg",
+     "caption": "Marconi, 1901",
+     "shape": 1.1,
+     "focus": [
+      0.12,
+      0.5
+     ],
+     "pip": "right",
+     "author": "James Vey",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Marconi_inside_Cabot_Tower_St_John%27s_1901.jpg"
+    }
    }
   },
   {
@@ -120,7 +133,19 @@
     "palette": "purple",
     "icon": "mic",
     "top": "Born Dec 12, 1915",
-    "bottom": "Hoboken, New Jersey"
+    "bottom": "Hoboken, New Jersey",
+    "photo": {
+     "file": "2026-12-12/sinatra.jpg",
+     "caption": "Frank Sinatra",
+     "shape": 1.0,
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "author": "William P. Gottlieb",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Frank_Sinatra_by_Gottlieb_c1947-_2_(cropped).jpg"
+    }
    }
   },
   {
@@ -153,7 +178,21 @@
      6,
      1,
      6
-    ]
+    ],
+    "photo": {
+     "file": "2026-12-12/nairobi.jpg",
+     "caption": "Nairobi, Kenya",
+     "shape": 1.2,
+     "focus": [
+      0.1,
+      0.6
+     ],
+     "pip": "right",
+     "author": "Cynthia Omondi",
+     "credit": "Cynthia Omondi, CC BY 4.0",
+     "license": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_06.jpg"
+    }
    }
   },
   {
@@ -168,7 +207,21 @@
     "number": 195,
     "top": "PARIS AGREEMENT · 2015",
     "mid": "countries signed up",
-    "bottom": "to fight climate change"
+    "bottom": "to fight climate change",
+    "photo": {
+     "file": "2026-12-12/paris.jpg",
+     "caption": "Paris, Dec 12, 2015",
+     "shape": 1.2,
+     "focus": [
+      0.65,
+      0.5
+     ],
+     "when": "last",
+     "author": "UNclimatechange",
+     "credit": "UNclimatechange, CC BY 2.0",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Adoption_of_the_Paris_Agreement_(23677269226).jpg"
+    }
    }
   },
   {
@@ -183,7 +236,21 @@
     "number": 13000000,
     "top": "Feast of Our Lady of Guadalupe",
     "mid": "pilgrims in two days (2025)",
-    "bottom": "Basilica of Guadalupe, Mexico City"
+    "bottom": "Basilica of Guadalupe, Mexico City",
+    "photo": {
+     "file": "2026-12-12/guadalupe.jpg",
+     "caption": "Guadalupe Basilica",
+     "shape": 1.15,
+     "focus": [
+      0.95,
+      0.4
+     ],
+     "when": "last",
+     "author": "Lidia Lopez",
+     "credit": "Lidia Lopez, CC BY 2.0",
+     "license": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mexico_City_Basilica_of_Our_Lady_of_Guadalupe.jpg"
+    }
    }
   },
   {
@@ -196,7 +263,7 @@
  ],
  "youtube": {
   "title": "5 Things About December 12 📻🐧🐼 #shorts",
-  "description": "Pip and Bao on why December 12 is special: the first transatlantic radio signal (1901), Frank Sinatra's birthday (1915), Kenya's independence (1963), the Paris Agreement (2015) and the Feast of Our Lady of Guadalupe.\n\n#onthisday #history #funfacts #shorts"
+  "description": "Pip and Bao on why December 12 is special: the first transatlantic radio signal (1901), Frank Sinatra's birthday (1915), Kenya's independence (1963), the Paris Agreement (2015) and the Feast of Our Lady of Guadalupe.\n\n#onthisday #history #funfacts #shorts\n\nPhotos (cropped):\nMarconi, 1901: James Vey, Public domain https://commons.wikimedia.org/wiki/File:Marconi_inside_Cabot_Tower_St_John%27s_1901.jpg\nFrank Sinatra: William P. Gottlieb, Public domain https://commons.wikimedia.org/wiki/File:Frank_Sinatra_by_Gottlieb_c1947-_2_(cropped).jpg\nNairobi, Kenya: Cynthia Omondi, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_06.jpg\nParis, Dec 12, 2015: UNclimatechange, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ https://commons.wikimedia.org/wiki/File:Adoption_of_the_Paris_Agreement_(23677269226).jpg\nGuadalupe Basilica: Lidia Lopez, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ https://commons.wikimedia.org/wiki/File:Mexico_City_Basilica_of_Our_Lady_of_Guadalupe.jpg"
  },
  "sources": [
   "https://www.arrl.org/news/radio-anniversaries-abound-in-december",

@@ -28,7 +28,7 @@
     if (i === 0) return shot('open', a, b);
     if (scene && l.who === 'pip' && d > 3.2) {
       var m = a + (fresh ? Math.min(2.7, d * 0.42) : 1.5), e = d > 8 ? b - 1.7 : b;
-      shot(fresh ? 'desk' : 'single', a, m); shot('world', m, e); if (e < b) shot('single', e, b, { host: 'bao', react: true }); return;
+      shot(fresh ? 'desk' : 'single', a, m); if (scene.photo) { var late = scene.photo.when === 'last', mid = lerp(m, e, late ? 0.48 : 0.52); shot(late ? 'world' : 'photo', m, mid); shot(late ? 'photo' : 'world', mid, e); } else shot('world', m, e); if (e < b) shot('single', e, b, { host: 'bao', react: true }); return;
     }
     if (i === n - 2) return shot('both', a, b);
     shot(l.who === 'bao' && l.card && l.card % 3 === 0 ? 'both' : 'single', a, b);
@@ -66,11 +66,12 @@
 
   // ---------- islands ----------
   var sky = stage(0xE6F0FF, 0x9FBF7A), guide = H.createHost('pip'), worlds = {}; guide.group.scale.multiplyScalar(0.72); sky.add(guide.group);
-  function world(c) { if (!worlds[c]) { worlds[c] = H.world(CARDS[c], S); sky.add(worlds[c].group); } return worlds[c]; }
+  function world(c, photo) { if (!worlds[c]) { var f = CARDS[parseInt(c, 10)]; worlds[c] = H.world(photo ? { scene: { template: 'photo', palette: f.scene.palette, photo: f.scene.photo } } : f, S); sky.add(worlds[c].group); } return worlds[c]; }
   function islands(s, t) {
-    var w = world(s.card), u = t - s.a, k = u / Math.max(4, s.b - s.a), trip = w.template === 'travel_arc'; for (var c in worlds) worlds[c].group.visible = +c === s.card; w.update(u, t);
+    var ph = s.kind === 'photo', id = s.card + (ph ? 'p' : ''), w = world(id, ph), u = t - s.a, k = u / Math.max(4, s.b - s.a), trip = w.template === 'travel_arc'; for (var c in worlds) worlds[c].group.visible = c === id; w.update(u, t);
     guide.group.scale.set(1.2, 1.16, 1.2).multiplyScalar(trip ? 0.6 : 0.72); guide.group.position.set(w.pipAt[0], 0, w.pipAt[2]); guide.group.floor = 0; guide.group.rotation.y = trip ? 0.1 : 0.28;
     guide.pose({ t: t, talk: talking('pip', t) * 0.8, open: mouth('pip', t), look: 0.3, point: 0.75, cheer: during(u, 0, 0.45) });
+    if (ph) { var m = w.pipAt[0] > 0 ? -1 : 1; guide.group.scale.set(1.2 * m, 1.16, 1.2).multiplyScalar(0.5); guide.group.rotation.y = 0.3 * m; see([lerp(-0.5, 0.4, k) * m, 1.5, 9.6 - 0.5 * k], [0, 0.86, 0]); return w; }
     var a = trip ? lerp(-0.06, 0.05, k) : lerp(-0.2, 0.16, k); see([sin(a) * 9.6, lerp(2.5, 2.9, k), Math.cos(a) * (9.9 - 0.7 * k)], trip ? [0, 0.3, 0] : [0, w.template === 'icon_hero' || w.template === 'calendar' ? 0.8 : 0.5, 0]);
     return w;
   }
@@ -95,7 +96,10 @@
     var c = CARDS[s.card] || {}, p = c.scene || {}, first = L.filter(function (l) { return l.card === s.card; })[0], u = t - s.a, i;
     // Show name
     ctx.save(); font(25); var sw = ctx.measureText(S.show).width; rr(360 - sw / 2 - 36, 30, sw + 60, 46, 23); ctx.fillStyle = 'rgba(40,24,60,.55)'; ctx.fill(); ctx.beginPath(); ctx.arc(360 - sw / 2 - 14, 53, 7, 0, 7); ctx.fillStyle = Math.floor(t * 2) % 2 ? '#FF4F5E' : '#FF9AA2'; ctx.fill(); ctx.fillStyle = '#FFFFFF'; ctx.textBaseline = 'middle'; ctx.fillText(S.show, 360 - sw / 2 + 4, 55); ctx.restore();
-    if (s.kind === 'world') {
+    if (s.kind === 'photo') {
+      var ph = p.photo; label([ph.caption], 360, 140, 60, pop(u, 0.1), null, '#FFD93B', 640);
+      if (ph.credit) label(['Photo: ' + ph.credit], 360, 934, 22, ease(u, 0.2, 0.5), 'rgba(40,24,60,.6)', '#FFFFFF', 600);
+    } else if (s.kind === 'world') {
       label([p.top || (w.template === 'calendar' ? S.title[1] : c.title)], 360, 142, 64, pop(u, 0.12), null, '#FFD93B', 640);
       if (p.bottom) label(wrap(p.bottom, 34, 560), 360, 228, 34, pop(u, 0.45), '#FFFDF6', '#3B2413', 600);
       if (w.template === 'counter') { label([number(p, u)], 360, 850, 124, pop(u, 0.25), null, '#FFD93B', 620); label([p.mid || ''], 360, 936, 38, pop(u, 0.6), null, '#FFFFFF', 640); }
@@ -126,11 +130,12 @@
     H.duration = 4; H.frame = function (t) { paintSky(['#5FB3DC', '#E6F7FF']); items.forEach(function (o, i) { o.group.position.x = (i % 3 - 1) * 1.25; o.group.position.y = 3.6 - Math.floor(i / 3) * 1.45; o.tick(t); }); see([0, 2.5, 14.5], [0, 1.6, 0]); renderer.render(box, camera); ctx.drawImage(gl, 0, 0, W, HT); };
   } else {
     H.duration = S.dur;
-    H.frame = function (t) { var s = shotAt(t), w = null; if (s.kind === 'world') { w = islands(s, t); paintSky(w.sky); renderer.render(sky, camera); } else { studio(s, t); renderer.render(room, camera); } ctx.drawImage(gl, 0, 0, W, HT); words(t, s, w); };
+    H.frame = function (t) { var s = shotAt(t), w = null; if (s.kind === 'world' || s.kind === 'photo') { w = islands(s, t); paintSky(w.sky); renderer.render(sky, camera); } else { studio(s, t); renderer.render(room, camera); } ctx.drawImage(gl, 0, 0, W, HT); words(t, s, w); };
   }
   H.shots = SHOTS;
   H.jpeg = function (t) { H.frame(t); return out.toDataURL('image/jpeg', 0.93); };
   H.info = function () { var g = renderer.getContext(), x = g.getExtension('WEBGL_debug_renderer_info'); return { gpu: x ? g.getParameter(x.UNMASKED_RENDERER_WEBGL) : '?', calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, seconds: H.duration }; };
-  H.frame(0.5); H.ready = true;
-  if (q.get('play') !== null) (function loop(ms) { H.frame(ms / 1000 % H.duration); requestAnimationFrame(loop); })(0);
+  // Photos must be ready before the first frame. A missing photo stops the render.
+  Promise.all(CARDS.map(function (c) { var f = c.scene && c.scene.photo && c.scene.photo.file; if (!f) return; var im = new Image(); im.src = 'photos/' + f; H.photos[f] = im; return im.decode().catch(function () { throw Error('Photo not found: ' + f); }); })).then(function () { H.frame(0.5); H.ready = true;
+  if (q.get('play') !== null) (function loop(ms) { H.frame(ms / 1000 % H.duration); requestAnimationFrame(loop); })(0); });
 })();
