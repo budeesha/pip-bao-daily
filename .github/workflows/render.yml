@@ -1,0 +1,44 @@
+name: Render an episode
+on:
+  push:
+    branches: ['claude/**']
+    paths: [episode.json]
+permissions:
+  contents: write
+concurrency: { group: 'render-${{ github.ref }}', cancel-in-progress: true }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ASSETS: /home/runner/pip-assets
+      WORKDIR: ${{ github.workspace }}/out
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: '/home/runner/pip-assets', key: kokoro-v1.0-int8 }
+      - name: Render
+        run: |
+          set -o pipefail
+          mkdir -p "$ASSETS" "$WORKDIR"; cp episode.json "$WORKDIR/"
+          {
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 fonts-dejavu-core >/dev/null
+            cd .claude/skills/pip-bao-daily/scripts
+            python3 check.py episode && bash setup.sh && python3 tts.py && python3 render.py plan && python3 render.py && python3 check.py video
+          } 2>&1 | tee "$WORKDIR/log.txt"
+      - name: Publish the result
+        if: always() && !cancelled()
+        env: { RESULT: '${{ job.status }}' }
+        run: |
+          cd "$WORKDIR"
+          echo "{\"result\":\"$RESULT\",\"commit\":\"$GITHUB_SHA\"}" > status.json
+          files=(); for f in log.txt sheet.jpg final.mp4; do [ -f "$f" ] && files+=("$f"); done
+          if [ "$RESULT" = success ]; then
+            date=$(python3 -c 'import json; print(json.load(open("episode.json"))["date"])')
+            cp final.mp4 video.mp4
+            gh release view "video-$date" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "video-$date" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease -t "Episode $date" -n ''
+            gh release upload "video-$date" -R "$GITHUB_REPOSITORY" --clobber video.mp4
+          fi
+          gh release create "run-$GITHUB_SHA" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease -t "Run ${GITHUB_SHA::7}" -n '' "${files[@]}"
+          gh release upload "run-$GITHUB_SHA" -R "$GITHUB_REPOSITORY" status.json  # last, because tools/wait.sh looks for it

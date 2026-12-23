@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-12",
+ "slug": "pip-bao-2026-12-12",
+ "lines": [
+  {
+   "who": "pip",
+   "text": "Psst! Bao! Do you know what today is?",
+   "card": 0
+  },
+  {
+   "who": "bao",
+   "text": "Saturday. Go away.",
+   "card": 0
+  },
+  {
+   "who": "pip",
+   "text": "It's December twelfth! Twelve, twelve! Here are five things that make it special!",
+   "card": 0
+  },
+  {
+   "who": "pip",
+   "text": "Number one! In 1901, Marconi heard the first radio signal ever sent across the Atlantic. Just three tiny beeps, the letter S in Morse code.",
+   "card": 1
+  },
+  {
+   "who": "bao",
+   "text": "Three beeps? Sounds like my microwave.",
+   "card": 1
+  },
+  {
+   "who": "pip",
+   "text": "Number two! Frank Sinatra was born on this day in 1915, in Hoboken, New Jersey.",
+   "card": 2
+  },
+  {
+   "who": "bao",
+   "text": "Fine. He can sing me back to sleep.",
+   "card": 2
+  },
+  {
+   "who": "pip",
+   "text": "Number three! In 1963, Kenya became independent. Kenyans celebrate Jamhuri Day today!",
+   "card": 3
+  },
+  {
+   "who": "bao",
+   "text": "Okay. That's actually great.",
+   "card": 3
+  },
+  {
+   "who": "pip",
+   "text": "Number four! In 2015, 195 countries adopted the Paris Agreement to fight climate change.",
+   "card": 4
+  },
+  {
+   "who": "bao",
+   "text": "Good. Pandas like it cool.",
+   "card": 4
+  },
+  {
+   "who": "pip",
+   "text": "Number five! It's the Feast of Our Lady of Guadalupe. Last year, nearly 13 million pilgrims visited her basilica in Mexico City in just two days.",
+   "card": 5
+  },
+  {
+   "who": "bao",
+   "text": "Thirteen million?! Fine. Today is pretty special.",
+   "card": 5,
+   "clip": "surprised"
+  },
+  {
+   "who": "pip",
+   "text": "Told you! Follow for more amazing days!",
+   "card": 6,
+   "clip": "wave"
+  },
+  {
+   "who": "bao",
+   "text": "Wake me up tomorrow.",
+   "card": 6,
+   "clip": "yawn"
+  }
+ ],
+ "cards": [
+  {
+   "n": "",
+   "year": "DEC 12",
+   "title": "5 things about today",
+   "color": "#FF7043",
+   "scene": {
+    "template": "calendar",
+    "month": "DEC",
+    "day": "12",
+    "bottom": "5 things about today"
+   }
+  },
+  {
+   "n": "1",
+   "year": "1901",
+   "title": "First radio signal across the Atlantic",
+   "color": "#29B6F6",
+   "scene": {
+    "template": "travel_arc",
+    "palette": "night",
+    "icon_from": "radio",
+    "icon_to": "radio",
+    "from": "ENGLAND",
+    "to": "CANADA",
+    "top": "· · ·  =  S",
+    "bottom": "3,440 km without a wire"
+   }
+  },
+  {
+   "n": "2",
+   "year": "1915",
+   "title": "Frank Sinatra is born",
+   "color": "#AB47BC",
+   "scene": {
+    "template": "icon_hero",
+    "palette": "purple",
+    "icon": "mic",
+    "top": "Born Dec 12, 1915",
+    "bottom": "Hoboken, New Jersey"
+   }
+  },
+  {
+   "n": "3",
+   "year": "1963",
+   "title": "Kenya becomes independent",
+   "color": "#43A047",
+   "scene": {
+    "template": "celebration",
+    "palette": "forest",
+    "colors": [
+     "#FFFFFF",
+     "#BB0000",
+     "#43A047"
+    ],
+    "icon": "flag",
+    "top": "Jamhuri Day",
+    "mid": "KENYA",
+    "bottom": "Independent since Dec 12, 1963",
+    "flag_colors": [
+     "#111111",
+     "#BB0000",
+     "#006600"
+    ]
+   }
+  },
+  {
+   "n": "4",
+   "year": "2015",
+   "title": "Paris climate agreement adopted",
+   "color": "#26A69A",
+   "scene": {
+    "template": "counter",
+    "palette": "ocean",
+    "icon": "globe",
+    "number": 195,
+    "top": "PARIS AGREEMENT · 2015",
+    "mid": "countries signed up",
+    "bottom": "to fight climate change"
+   }
+  },
+  {
+   "n": "5",
+   "year": "EVERY YEAR",
+   "title": "Feast of Our Lady of Guadalupe",
+   "color": "#E53935",
+   "scene": {
+    "template": "counter",
+    "palette": "wine",
+    "icon": "flower",
+    "number": 13000000,
+    "top": "Feast of Our Lady of Guadalupe",
+    "mid": "pilgrims in two days (2025)",
+    "bottom": "Basilica of Guadalupe, Mexico City"
+   }
+  },
+  {
+   "n": "",
+   "year": "SEE YOU!",
+   "title": "Follow for more amazing days",
+   "color": "#FF7043",
+   "icon": "calendar"
+  }
+ ],
+ "youtube": {
+  "title": "5 Things About December 12 📻🐧🐼 #shorts",
+  "description": "Pip and Bao on why December 12 is special: the first transatlantic radio signal (1901), Frank Sinatra's birthday (1915), Kenya's independence (1963), the Paris Agreement (2015) and the Feast of Our Lady of Guadalupe.\n\n#onthisday #history #funfacts #shorts"
+ },
+ "sources": [
+  "https://www.arrl.org/news/radio-anniversaries-abound-in-december",
+  "https://www.biography.com/actor/frank-sinatra",
+  "https://www.history.com/this-day-in-history/december-12/kenya-declares-independence-from-britain",
+  "https://legal.un.org/avl/ha/pa/pa.html",
+  "https://www.aleteia.org/2025/12/16/our-lady-of-guadalupe-basilica-drew-record-crowd/"
+ ]
+}
