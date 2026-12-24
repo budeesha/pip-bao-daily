@@ -14,22 +14,22 @@
   },
   {
    "who": "pip",
-   "text": "It's December twenty-fifth! I wrapped up five things about today, just for you!",
+   "text": "It's December twenty-fifth! Here are five things to unwrap!",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! On Christmas Day 1941, Bing Crosby sang White Christmas on the radio for the first time. His record has sold about 50 million copies!",
+   "text": "Number one! On Christmas Day 1941, Bing Crosby first sang White Christmas on the radio. His record sold about 50 million copies!",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Fifty million? And I still hum it wrong.",
+   "text": "Fifty million? I only hum it.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! On Christmas night 1758, a German farmer spotted Halley's Comet, the first comet ever to come back just as predicted.",
+   "text": "Number two! On Christmas 1758, a German farmer spotted Halley's Comet, coming back just as predicted!",
    "card": 2
   },
   {
@@ -39,7 +39,7 @@
   },
   {
    "who": "pip",
-   "text": "Number three! The NBA played its first Christmas Day games in 1947. In New York, the Knicks beat the Providence Steamrollers, 89 to 75.",
+   "text": "Number three! The NBA played its first Christmas games in 1947. The Knicks beat the Providence Steamrollers!",
    "card": 3
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "who": "pip",
-   "text": "Number four! Clara Barton was born on Christmas Day in 1821, in Massachusetts. She grew up to start the American Red Cross!",
+   "text": "Number four! Clara Barton was born on this day in 1821. She started the American Red Cross!",
    "card": 4
   },
   {
@@ -59,24 +59,24 @@
   },
   {
    "who": "pip",
-   "text": "Number five! In 2021, the James Webb Space Telescope blasted off on Christmas morning. Now it studies the stars from almost a million miles away!",
+   "text": "Number five! On Christmas 2021, the Webb Space Telescope blasted off. Now it studies the stars from almost a million miles away!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "A million miles?! Best Christmas present ever.",
+   "text": "A million miles?! Best present ever.",
    "card": 5,
    "clip": "surprised"
   },
   {
    "who": "pip",
-   "text": "I knew you'd love it! Follow for more amazing days!",
+   "text": "Told you! Follow for more amazing days!",
    "card": 6,
    "clip": "wave"
   },
   {
    "who": "bao",
-   "text": "Merry Christmas, everyone. Nap time.",
+   "text": "Merry Christmas. Nap time.",
    "card": 6,
    "clip": "yawn"
   }
@@ -104,10 +104,10 @@
     "palette": "wine",
     "icon": "music",
     "top": "“White Christmas”",
-    "bottom": "First sung on radio Dec 25, 1941",
+    "bottom": "On the radio, Dec 25, 1941",
     "photo": {
      "commons": "File:Bing Crosby 1930s.jpg",
-     "caption": "Bing Crosby, 1930s",
+     "caption": "Bing Crosby",
      "shape": 0.95,
      "focus": [
       0.5,
@@ -130,9 +130,9 @@
     "photo": {
      "commons": "File:Lspn comet halley.jpg",
      "caption": "Halley’s Comet, 1986",
-     "shape": 1.2,
+     "shape": 1.35,
      "focus": [
-      0.5,
+      0.0,
       0.5
      ]
     }
@@ -146,7 +146,7 @@
    "scene": {
     "template": "then_now",
     "palette": "sunset",
-    "icon": "ball",
+    "icon": "trophy",
     "then": 1947,
     "now": 2026,
     "top": "Christmas Hoops",
