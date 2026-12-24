@@ -1,82 +1,82 @@
 {
- "date": "2026-12-12",
- "slug": "pip-bao-2026-12-12",
+ "date": "2026-12-25",
+ "slug": "pip-bao-2026-12-25",
  "lines": [
   {
    "who": "pip",
-   "text": "Psst! Bao! Do you know what today is?",
+   "text": "Merry Christmas, Bao! Rise and shine!",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Saturday. Go away.",
+   "text": "I asked Santa for more sleep.",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "It's December twelfth! Twelve, twelve! Here are five things that make it special!",
+   "text": "It's December twenty-fifth! I wrapped up five things about today, just for you!",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1901, Marconi heard the first radio signal ever sent across the Atlantic. Just three tiny beeps, the letter S in Morse code.",
+   "text": "Number one! On Christmas Day 1941, Bing Crosby sang White Christmas on the radio for the first time. His record has sold about 50 million copies!",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Three beeps? Sounds like my microwave.",
+   "text": "Fifty million? And I still hum it wrong.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Frank Sinatra was born on this day in 1915, in Hoboken, New Jersey.",
+   "text": "Number two! On Christmas night 1758, a German farmer spotted Halley's Comet, the first comet ever to come back just as predicted.",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Fine. He can sing me back to sleep.",
+   "text": "Finally, a guest who shows up on time.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! In 1963, Kenya became independent. Kenyans celebrate Jamhuri Day today!",
+   "text": "Number three! The NBA played its first Christmas Day games in 1947. In New York, the Knicks beat the Providence Steamrollers, 89 to 75.",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Okay. That's actually great.",
+   "text": "I'll cheer from the couch.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! In 2015, 195 countries adopted the Paris Agreement to fight climate change.",
+   "text": "Number four! Clara Barton was born on Christmas Day in 1821, in Massachusetts. She grew up to start the American Red Cross!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "Good. Pandas like it cool.",
+   "text": "A gift to everyone. I like her.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! It's the Feast of Our Lady of Guadalupe. Last year, nearly 13 million pilgrims visited her basilica in Mexico City in just two days.",
+   "text": "Number five! In 2021, the James Webb Space Telescope blasted off on Christmas morning. Now it studies the stars from almost a million miles away!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "Thirteen million?! Fine. Today is pretty special.",
+   "text": "A million miles?! Best Christmas present ever.",
    "card": 5,
    "clip": "surprised"
   },
   {
    "who": "pip",
-   "text": "Told you! Follow for more amazing days!",
+   "text": "I knew you'd love it! Follow for more amazing days!",
    "card": 6,
    "clip": "wave"
   },
   {
    "who": "bao",
-   "text": "Wake me up tomorrow.",
+   "text": "Merry Christmas, everyone. Nap time.",
    "card": 6,
    "clip": "yawn"
   }
@@ -84,154 +84,116 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 12",
+   "year": "DEC 25",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
     "month": "DEC",
-    "day": "12",
+    "day": "25",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1901",
-   "title": "First radio signal across the Atlantic",
-   "color": "#29B6F6",
+   "year": "1941",
+   "title": "“White Christmas” hits the radio",
+   "color": "#E53935",
    "scene": {
-    "template": "travel_arc",
-    "palette": "night",
-    "icon_from": "radio",
-    "icon_to": "radio",
-    "from": "ENGLAND",
-    "to": "CANADA",
-    "top": "· · ·  =  S",
-    "bottom": "3,440 km without a wire",
+    "template": "icon_hero",
+    "palette": "wine",
+    "icon": "music",
+    "top": "“White Christmas”",
+    "bottom": "First sung on radio Dec 25, 1941",
     "photo": {
-     "commons": "File:Marconi inside Cabot Tower St John's 1901.jpg",
-     "caption": "Marconi, 1901",
-     "shape": 1.1,
+     "commons": "File:Bing Crosby 1930s.jpg",
+     "caption": "Bing Crosby, 1930s",
+     "shape": 0.95,
      "focus": [
-      0.12,
-      0.5
-     ],
-     "pip": "right"
+      0.5,
+      0.2
+     ]
     }
    }
   },
   {
    "n": "2",
-   "year": "1915",
-   "title": "Frank Sinatra is born",
-   "color": "#AB47BC",
+   "year": "1758",
+   "title": "Halley’s Comet comes back",
+   "color": "#7E57C2",
    "scene": {
     "template": "icon_hero",
-    "palette": "purple",
-    "icon": "mic",
-    "top": "Born Dec 12, 1915",
-    "bottom": "Hoboken, New Jersey",
+    "palette": "night",
+    "icon": "star",
+    "top": "Halley’s Comet",
+    "bottom": "Seen again on Dec 25, 1758",
     "photo": {
-     "commons": "File:Frank Sinatra by Gottlieb c1947- 2 (cropped).jpg",
-     "caption": "Frank Sinatra",
-     "shape": 1.0,
+     "commons": "File:Lspn comet halley.jpg",
+     "caption": "Halley’s Comet, 1986",
+     "shape": 1.2,
      "focus": [
       0.5,
-      0.3
+      0.5
      ]
     }
    }
   },
   {
    "n": "3",
-   "year": "1963",
-   "title": "Kenya becomes independent",
-   "color": "#43A047",
+   "year": "1947",
+   "title": "First NBA Christmas games",
+   "color": "#FB8C00",
    "scene": {
-    "template": "celebration",
-    "palette": "forest",
-    "colors": [
-     "#FFFFFF",
-     "#BB0000",
-     "#43A047"
-    ],
-    "icon": "flag",
-    "top": "Jamhuri Day",
-    "mid": "KENYA",
-    "bottom": "Independent since Dec 12, 1963",
-    "flag_colors": [
-     "#111111",
-     "#FFFFFF",
-     "#BB0000",
-     "#FFFFFF",
-     "#006600"
-    ],
-    "flag_widths": [
-     6,
-     1,
-     6,
-     1,
-     6
-    ],
-    "photo": {
-     "commons": "File:Skyline of Nairobi 06.jpg",
-     "caption": "Nairobi, Kenya",
-     "shape": 1.2,
-     "focus": [
-      0.1,
-      0.6
-     ],
-     "pip": "right"
-    }
+    "template": "then_now",
+    "palette": "sunset",
+    "icon": "ball",
+    "then": 1947,
+    "now": 2026,
+    "top": "Christmas Hoops",
+    "bottom": "Knicks 89, Steamrollers 75"
    }
   },
   {
    "n": "4",
-   "year": "2015",
-   "title": "Paris climate agreement adopted",
+   "year": "1821",
+   "title": "Clara Barton is born",
    "color": "#26A69A",
    "scene": {
-    "template": "counter",
-    "palette": "ocean",
-    "icon": "globe",
-    "number": 195,
-    "top": "PARIS AGREEMENT · 2015",
-    "mid": "countries signed up",
-    "bottom": "to fight climate change",
+    "template": "icon_hero",
+    "palette": "teal",
+    "icon": "heart",
+    "top": "Born Dec 25, 1821",
+    "bottom": "Founder of the American Red Cross",
     "photo": {
-     "commons": "File:Adoption of the Paris Agreement (23677269226).jpg",
-     "caption": "Paris, Dec 12, 2015",
-     "shape": 1.2,
+     "commons": "File:Clarabartonwcbbrady.jpg",
+     "caption": "Clara Barton, c. 1865",
+     "shape": 0.95,
      "focus": [
-      0.65,
-      0.5
-     ],
-     "when": "last"
+      0.5,
+      0.2
+     ]
     }
    }
   },
   {
    "n": "5",
-   "year": "EVERY YEAR",
-   "title": "Feast of Our Lady of Guadalupe",
-   "color": "#E53935",
+   "year": "2021",
+   "title": "Webb Space Telescope launches",
+   "color": "#29B6F6",
    "scene": {
-    "template": "counter",
-    "palette": "wine",
-    "icon": "flower",
-    "number": 13000000,
-    "top": "Feast of Our Lady of Guadalupe",
-    "mid": "pilgrims in two days (2025)",
-    "bottom": "Basilica of Guadalupe, Mexico City",
+    "template": "icon_hero",
+    "palette": "space",
+    "icon": "rocket",
+    "top": "Webb Telescope",
+    "bottom": "Launched Dec 25, 2021",
     "photo": {
-     "commons": "File:Mexico City Basilica of Our Lady of Guadalupe.jpg",
-     "caption": "Guadalupe Basilica",
-     "shape": 1.15,
+     "commons": "File:James Webb Space Telescope Launch (NHQ202112250006).jpg",
+     "caption": "Webb lifts off, 2021",
+     "shape": 0.9,
      "focus": [
-      0.95,
-      0.4
-     ],
-     "when": "last"
+      0.5,
+      0.5
+     ]
     }
    }
   },
@@ -244,14 +206,16 @@
   }
  ],
  "youtube": {
-  "title": "5 Things About December 12 📻🐧🐼 #shorts",
-  "description": "Pip and Bao on why December 12 is special: the first transatlantic radio signal (1901), Frank Sinatra's birthday (1915), Kenya's independence (1963), the Paris Agreement (2015) and the Feast of Our Lady of Guadalupe.\n\n#onthisday #history #funfacts #shorts"
+  "title": "5 Things About December 25 🎁🐧🐼 #shorts",
+  "description": "Pip and Bao on why December 25 is special: “White Christmas” on the radio (1941), the return of Halley’s Comet (1758), the first NBA Christmas games (1947), Clara Barton's birthday (1821) and the launch of the James Webb Space Telescope (2021).\n\n#onthisday #christmas #history #funfacts #nasa #shorts"
  },
  "sources": [
-  "https://www.arrl.org/news/radio-anniversaries-abound-in-december",
-  "https://www.biography.com/actor/frank-sinatra",
-  "https://www.history.com/this-day-in-history/december-12/kenya-declares-independence-from-britain",
-  "https://legal.un.org/avl/ha/pa/pa.html",
-  "https://www.aleteia.org/2025/12/16/our-lady-of-guadalupe-basilica-drew-record-crowd/"
+  "https://en.wikipedia.org/wiki/White_Christmas_(song)",
+  "https://www.guinnessworldrecords.com/world-records/best-selling-single",
+  "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+  "https://en.wikipedia.org/wiki/NBA_on_Christmas_Day",
+  "https://en.wikipedia.org/wiki/Clara_Barton",
+  "https://science.nasa.gov/mission/webb/launch",
+  "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
  ]
 }
