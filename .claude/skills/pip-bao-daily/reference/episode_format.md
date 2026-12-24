@@ -1,11 +1,12 @@
 # episode.json
 
-One file describes the whole episode. `example_episode.json` (December 12) is a complete, working example.
+One file describes the whole episode. `example_episode.json` (December 24) is a complete, working example.
 
 ```json
 {
   "date": "YYYY-MM-DD",
   "slug": "pip-bao-YYYY-MM-DD",
+  "hook": ["WHY TRACK", "SANTA?"],
   "lines": [ {"who": "pip" | "bao", "text": "caption + spoken text", "card": 0-6, "clip": "optional kind", "say": "optional spoken text if it must differ from the caption"} ],
   "cards": [ 7 cards: 0 = intro, 1-5 = the five facts, 6 = outro ],
   "youtube": {"title": "...", "description": "..."},
@@ -14,15 +15,20 @@ One file describes the whole episode. `example_episode.json` (December 12) is a 
 ```
 
 ## lines
-- Order: 3 intro lines (card 0) → for each fact: Pip's fact line + Bao's reply (cards 1-5) → 2 outro lines (card 6).
-- Pip states the fact in one or two sentences (max ~30 words), starting "Number one!" … "Number five!".
-- Bao answers in one short sleepy, dry line (max ~10 words). Kind, never mean; on religious, national or serious
+- Order: 2 intro lines (card 0: Pip's question about fact 1, Bao's reaction) → for each fact: Pip's fact line + Bao's reply (cards 1-5) → 2 outro lines (card 6).
+- Pip states the fact in one or two sentences (max 18 words), starting "Number one!" … "Number five!".
+- Bao answers in one short sleepy, dry line (max 5 words). Kind, never mean; on religious, national or serious
   facts Bao is respectful (surprise or quiet approval, not a joke about the subject).
 - `say` lets the voice read something different from the caption (e.g. caption "1901", say "nineteen oh one" only
   if Kokoro misreads it; normally leave it out).
 - `clip` asks for a pose for that line: `surprised` or `yawn` (Bao), `wave` (Pip). None is the normal talking pose. Bao sips
   coffee and falls asleep by himself. The mouth always follows the voice.
-- Total speech should land between 50 and 65 seconds (the log prints the total length).
+- At most 125 words in all. The finished video should be 38 to 52 seconds (the log prints the total length).
+
+## hook
+The big words of the opening: the same question as Pip's first line, in 1 or 2 lines of at most 14 characters each, in capitals.
+The date and "5 THINGS" are added under it automatically. The 3D object of card 1 stands on the desk from the first moment, so
+choose an `icon` for card 1 that fits the question.
 
 ## cards
 `{"n": "1", "year": "1901", "title": "First radio signal across the Atlantic", "color": "#29B6F6", "scene": {...}, "icon": "optional"}`
@@ -61,6 +67,7 @@ Use `flag` only for flags made of plain horizontal stripes, in their real colour
 - `when`: "last" shows the 3D object first and the photo after it. Use it with `counter`, or when the photo fits the end of the line.
 
 ## youtube
-- `title` ≤ 70 characters, ends with `#shorts`, e.g. "5 Things About December 12 🐧🐼 #shorts".
-- `description`: one sentence listing the five facts, then 4-6 hashtags for US discovery, e.g.
+- `title` ≤ 60 characters, ends with `#shorts`. It is the opening question or a surprising true claim about fact 1, e.g.
+  "Why Does the Military Track Santa? 🎅🐧🐼 #shorts". Never "5 Things About …", no date, and nothing the video doesn't answer.
+- `description`: one sentence listing the five facts and naming the date ("5 things about December 24: …"), then 4-6 hashtags for US discovery, e.g.
   `#onthisday #nationalday #history #funfacts #didyouknow #shorts` (add one topical tag such as `#nasa`).

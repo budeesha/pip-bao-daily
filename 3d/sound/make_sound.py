@@ -40,7 +40,7 @@ for i, l in enumerate(EP['lines']):
     lines.append({'who': l['who'], 'card': l.get('card', 0), 'clip': l.get('clip'), 'at': round(t, 3), 'end': round(end, 3), 'chunks': chunks(l['text'], t, end), 'mouth': mouth(a, i)}); t = end + 0.22
 DUR = math.ceil((t + 1.5) * FPS) / FPS
 month = day.strftime('%B').upper()
-show = {'dur': DUR, 'date': EP['date'], 'month': month[:3], 'day': str(day.day), 'show': EP.get('show_name', 'PIP & BAO LIVE'), 'title': ['5 THINGS ABOUT', f'{month} {day.day}'], 'lines': lines, 'cards': EP['cards']}
+show = {'dur': DUR, 'date': EP['date'], 'month': month[:3], 'day': str(day.day), 'show': EP.get('show_name', 'PIP & BAO LIVE'), 'title': EP.get('hook') or ['5 THINGS ABOUT', f'{month} {day.day}'], 'hook': bool(EP.get('hook')), 'lines': lines, 'cards': EP['cards']}
 open(os.path.join(HERE, '..', 'public', 'pip', 'timing.js'), 'w', encoding='utf8').write('// Made by sound/make_sound.py. Do not edit.\nwindow.PIP_SHOW = ' + json.dumps(show) + ';\n')
 print('LENGTH', round(DUR, 2), 's')
 if DRAFT: sys.exit()

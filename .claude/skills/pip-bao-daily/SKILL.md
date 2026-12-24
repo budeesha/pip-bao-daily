@@ -5,7 +5,7 @@ description: Make and publish the daily "Pip & Bao" podcast Short, where a 3D to
 
 # Pip & Bao: 5 things about today
 
-A ~60-second vertical Short. Pip (an excited penguin) tells five verified facts about today's date. Bao (a
+A ~45-second vertical Short. It opens with a question about the best fact. Pip (an excited penguin) then tells five verified facts about today's date. Bao (a
 sleepy panda with a coffee mug) answers each with a dry one-liner. Everything is a 3D toy world made in code (`3d/`,
 Three.js): the podcast studio, and a floating island for each fact with a 3D object and, when there is a good free one, a
 real photo of the person or place in a gold frame. Kokoro voices with synced mouths, captions and light music. Each run makes the episode for the next 7:00 am US Eastern posting time.
@@ -34,7 +34,8 @@ Use the `date` from `when.py`. Search the web and pick five facts for this calen
     as "It's National ___ Day!";
   - US sport or pop culture tied to the date.
 - 1-2 facts can be global for variety: a world first, a space or nature event, a well-known holiday.
-- Use at least three different kinds across the five, and put the most exciting US fact first or last.
+- Use at least three different kinds across the five, and put the most exciting US fact **first**: the title, the opening
+  question and the first picture are all about it. Choose one that makes a stranger curious without knowing the date.
 
 Rules for every fact:
 - **Sites the scheduled run can open:** its network settings allow only a list of sites. Pick source pages from these:
@@ -51,11 +52,12 @@ Rules for every fact:
 ## 3. Write `episode.json` (in the top folder)
 
 Follow `reference/episode_format.md`. `reference/example_episode.json` is a complete episode to copy the shape from.
-- Intro (card 0): Pip wakes Bao ("Psst! Bao! …"), Bao grumbles, Pip announces the date and "five things". Vary
-  this wording every day.
-- Each fact: Pip's line (≤ 30 words, "Number one!" …), then Bao's reply (≤ 10 words, dry and kind). Use `"clip":
+- Intro (card 0), 2 lines only: Pip asks one curious question about fact 1 (≤ 11 words, no greeting, no date), and Bao wakes up
+  with a reaction (≤ 5 words). Fact 1 answers the question. `hook` is the same question in 2 to 5 words, in big letters.
+  The question must be honest: the video really answers it, and nothing is exaggerated. Vary the kind of question every day.
+- Each fact: Pip's line (≤ 18 words, "Number one!" …), then Bao's reply (≤ 5 words, dry and kind). At most 125 words in the whole episode. Use `"clip":
   "surprised"` on Bao's most amazed reply.
-- Outro (card 6): Pip asks people to follow (`"clip": "wave"`), Bao has the last sleepy word (`"clip": "yawn"`).
+- Outro (card 6): Pip asks people to follow, in ≤ 6 words (`"clip": "wave"`), Bao has the last sleepy word (`"clip": "yawn"`).
 - One `scene` per fact card. Pick the template and 3D object that show the fact best, and give every fact a different
   palette and colour.
 - A real `photo` on 3 to 5 of the facts (see below).
@@ -87,7 +89,7 @@ bash tools/wait.sh      # up to 9 minutes; run it again while it says "Still wai
 ```
 It downloads `results/sheet.jpg` (one frame every 2 s), `results/photos.jpg` (the photos), `results/log.txt` (photos used,
 length, sound level), `results/post.json` (title and description with the photo credits) and `results/final.mp4`.
-If the total is under 55 s or over 75 s, adjust the lines. Every new push of `episode.json` renders again.
+If the total is under 38 s or over 52 s, adjust the lines. Every new push of `episode.json` renders again.
 
 ## 5. Check before handing over
 
@@ -98,6 +100,7 @@ Confirm all of these:
 - a `PHOTO … SKIPPED` line in the log is fine, but choose another photo if fewer than 3 are left and you are rendering again anyway;
 - the studio, the islands and both hosts look right, with nothing cut off;
 - captions are spelled right and readable, and no other text touches them;
+- the first picture makes sense without sound: the question is readable, and the object on the desk fits it;
 - the fact cards match the facts;
 - no text runs off screen.
 

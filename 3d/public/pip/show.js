@@ -27,8 +27,8 @@
     if (fresh) WIPES.push({ at: a, card: l.card });
     if (i === 0) return shot('open', a, b);
     if (scene && l.who === 'pip' && d > 3.2) {
-      var m = a + (fresh ? Math.min(2.7, d * 0.42) : 1.5), e = d > 8 ? b - 1.7 : b;
-      shot(fresh ? 'desk' : 'single', a, m); if (scene.photo && e - m < 2.6) shot('photo', m, e); else if (scene.photo) { var late = scene.photo.when === 'last', mid = lerp(m, e, late ? 0.48 : 0.52); shot(late ? 'world' : 'photo', m, mid); shot(late ? 'photo' : 'world', mid, e); } else shot('world', m, e); if (e < b) shot('single', e, b, { host: 'bao', react: true }); return;
+      var m = a + (fresh ? Math.min(2.7, d * 0.36) : 1.5), e = d > 8 ? b - 1.7 : b;
+      shot(fresh ? 'desk' : 'single', a, m); if (scene.photo && e - m < 3.4) shot('photo', m, e); else if (scene.photo) { var late = scene.photo.when === 'last', mid = lerp(m, e, late ? 0.48 : 0.52); shot(late ? 'world' : 'photo', m, mid); shot(late ? 'photo' : 'world', mid, e); } else shot('world', m, e); if (e < b) shot('single', e, b, { host: 'bao', react: true }); return;
     }
     if (i === n - 2) return shot('both', a, b);
     shot(l.who === 'bao' && l.card && l.card % 3 === 0 ? 'both' : 'single', a, b);
@@ -53,9 +53,11 @@
   function see(p, l) { camera.position.set(p[0], p[1], p[2]); camera.lookAt(l[0], l[1], l[2]); }
   function studio(s, t) {
     life(t); var u = t - s.a, k = ease(u, 0, s.b - s.a), i = s.host === 'pip' ? -1 : 1;
-    onDesk.forEach(function (o, c) { if (!o) return; o.group.visible = c === s.card && c > 0 && s.kind !== 'single'; if (o.group.visible) { var g = pop(t, L.filter(function (l) { return l.card === c; })[0].at + 0.25, 0.5); o.group.scale.setScalar(Math.max(1e-3, 0.56 * g)); o.tick(t); } });
+    var tease = S.hook && s.kind === 'open'; // the opening already shows the first fact's object
+    onDesk.forEach(function (o, c) { if (!o) return; o.group.visible = c === (tease ? 1 : s.card) && c > 0 && s.kind !== 'single'; if (o.group.visible) { var g = tease ? 1.05 : pop(t, L.filter(function (l) { return l.card === c; })[0].at + 0.25, 0.5); o.group.scale.setScalar(Math.max(1e-3, 0.56 * g)); o.tick(t); } });
     if (s.kind === 'open') { // Bao sleeps, Pip jumps up from behind the desk
-      var at = 0.3, up = pop(t, at, 0.45), o = ease(t, 0.12, 0.8); pip.group.position.y += (up - 1) * 1.7; pip.group.visible = t > at;
+      var at = S.hook ? -0.12 : 0.3, up = pop(t, at, 0.45), o = ease(t, 0.12, 0.8); pip.group.position.y += (up - 1) * 1.7; pip.group.visible = t > at;
+      if (S.hook) return see([lerp(0.3, 0, o), 2.75, lerp(8.5, 9.4 - 0.2 * u, o)], [0, 1.72, 0]); // everything is readable from the first picture
       return see([lerp(0.75, 0, o), lerp(1.95, 2.75, o), lerp(4.7, 9.4 - 0.2 * u, o)], [lerp(HX, 0, o), lerp(1.42, 1.62, o), 0]);
     }
     pip.group.visible = true;
@@ -106,7 +108,7 @@
       else if (w.template === 'then_now') { var k = ease(u, 0.2, Math.max(0.8, Math.min(2, s.b - s.a - 0.6))), y = Math.round(lerp(+p.now, +p.then, k)); label([String(y)], 360, 850, 124, pop(u, 0.15), null, '#FFD93B'); label([p.show_years_ago === false ? p.mid || '' : (p.now - p.then) + ' years ago'], 360, 936, 38, pop(u, 1.2), null, '#FFFFFF', 640); }
       else if (w.template === 'travel_arc') { [[p.to, V(-0.92, -0.62, 0.9)], [p.from, V(0.95, -0.55, -1.9)]].forEach(function (q) { var a = where(q[1]); label([q[0] || ''], Math.max(130, Math.min(590, a[0])), Math.min(925, a[1]), 32, pop(u, 0.3), '#1FA6A0', '#FFFFFF', 230); }); }
       else if (p.mid) label([p.mid], 360, 890, 84, pop(u, 0.4), null, '#FFFFFF', 600);
-    } else if (s.kind === 'open' || s.line === 1) { label(S.title, 360, 188, 84, pop(t, -1) * (1 + 0.02 * sin(t * 5)), null, '#FFD93B', 660); if (t < L[1].at) for (i = 0; i < 3; i++) { var z = (t * 0.7 + i / 3) % 1, a = where(V(HX - 0.05 + z * 0.35, 2.2 + z * 0.5, 0.2)); ctx.globalAlpha = sin(z * Math.PI); label(['z'], a[0], a[1], 34 + z * 44, 1, null, '#FFFFFF'); ctx.globalAlpha = 1; } }
+    } else if (s.kind === 'open' || s.line === 1) { label(S.title, 360, 188, 84, pop(t, -1) * (1 + 0.02 * sin(t * 5)), null, '#FFD93B', 660); if (S.hook) label([S.month + ' ' + S.day + '  ·  5 THINGS'], 360, 188 + S.title.length * 50 + 34, 30, 1, '#FF7043', '#FFFFFF'); if (t < L[1].at) for (i = 0; i < 3; i++) { var z = (t * 0.7 + i / 3) % 1, a = where(V(HX - 0.05 + z * 0.35, 2.2 + z * 0.5, 0.2)); if (S.hook && a[1] < 390) continue; ctx.globalAlpha = sin(z * Math.PI); label(['z'], a[0], a[1], 34 + z * 44, 1, null, '#FFFFFF'); ctx.globalAlpha = 1; } }
     else if (s.card === CARDS.length - 1) { var end = wrap(c.title.toUpperCase(), 60, 640), many = end.length > 2; if (many) end = wrap(c.title.toUpperCase(), 50, 660); label(end, 360, many ? 164 : 170, many ? 50 : 60, pop(t, first.at, 0.4), null, '#FFD93B', 660); }
     else if (s.card && c.title) {
       var g = pop(t, first.at - 0.05, 0.4), lines = wrap(c.title, 42, 540); if (c.n) label([c.n + '  ·  ' + c.year], 360, 118, 36, g, c.color, '#FFFFFF'); label(lines, 360, (c.n ? 172 : 128) + lines.length * 25, 42, pop(t, first.at + 0.08, 0.4), '#FFFDF6', '#3B2413', 600);
