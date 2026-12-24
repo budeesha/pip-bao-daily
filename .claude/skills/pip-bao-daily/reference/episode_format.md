@@ -16,14 +16,14 @@ One file describes the whole episode. `example_episode.json` (December 24) is a 
 
 ## lines
 - Order: 2 intro lines (card 0: Pip's question about fact 1, Bao's reaction) → for each fact: Pip's fact line + Bao's reply (cards 1-5) → 2 outro lines (card 6).
-- Pip states the fact in one or two sentences (max 18 words), starting "Number one!" … "Number five!".
+- Pip states the fact in one or two sentences (max 15 words), starting "Number one!" … "Number five!".
 - Bao answers in one short sleepy, dry line (max 5 words). Kind, never mean; on religious, national or serious
   facts Bao is respectful (surprise or quiet approval, not a joke about the subject).
 - `say` lets the voice read something different from the caption (e.g. caption "1901", say "nineteen oh one" only
   if Kokoro misreads it; normally leave it out).
 - `clip` asks for a pose for that line: `surprised` or `yawn` (Bao), `wave` (Pip). None is the normal talking pose. Bao sips
   coffee and falls asleep by himself. The mouth always follows the voice.
-- At most 125 words in all. The finished video should be 38 to 52 seconds (the log prints the total length).
+- At most 100 words in all. The finished video should be 38 to 50 seconds (the log prints the total length).
 
 ## hook
 The big words of the opening: the same question as Pip's first line, in 1 or 2 lines of at most 14 characters each, in capitals.

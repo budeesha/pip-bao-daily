@@ -14,7 +14,7 @@ if sys.argv[1] == "episode":
     if not 1 <= len(hook) <= 2 or any(not 1 <= len(h) <= 14 for h in hook): bad.append("hook must be 1 or 2 lines of at most 14 characters")
     if [L["who"] for L in ep["lines"] if L.get("card", 0) == 0] != ["pip", "bao"]: bad.append("the intro must be 2 lines: Pip's question, then Bao")
     if y["title"].lower().startswith("5 things"): bad.append("the YouTube title must be about the first fact, not '5 Things About'")
-    if words > 125: bad.append(f"{words} words is too long: at most 125")
+    if words > 100: bad.append(f"{words} words is too long: at most 100")
     for c in ep["cards"]:  # tools/photos.py checks the licence itself
         ph = (c.get("scene") or {}).get("photo")
         if ph and (not ph.get("commons", "").startswith("File:") or not 1 <= len(ph.get("caption", "")) <= 24): bad.append("a photo needs its Commons file name (File:...) and a caption of at most 24 characters")

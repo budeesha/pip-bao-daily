@@ -55,7 +55,7 @@ Follow `reference/episode_format.md`. `reference/example_episode.json` is a comp
 - Intro (card 0), 2 lines only: Pip asks one curious question about fact 1 (≤ 11 words, no greeting, no date), and Bao wakes up
   with a reaction (≤ 5 words). Fact 1 answers the question. `hook` is the same question in 2 to 5 words, in big letters.
   The question must be honest: the video really answers it, and nothing is exaggerated. Vary the kind of question every day.
-- Each fact: Pip's line (≤ 18 words, "Number one!" …), then Bao's reply (≤ 5 words, dry and kind). At most 125 words in the whole episode. Use `"clip":
+- Each fact: Pip's line (≤ 15 words, "Number one!" …), then Bao's reply (≤ 5 words, dry and kind). At most 100 words in the whole episode. Use `"clip":
   "surprised"` on Bao's most amazed reply.
 - Outro (card 6): Pip asks people to follow, in ≤ 6 words (`"clip": "wave"`), Bao has the last sleepy word (`"clip": "yawn"`).
 - One `scene` per fact card. Pick the template and 3D object that show the fact best, and give every fact a different
@@ -89,7 +89,7 @@ bash tools/wait.sh      # up to 9 minutes; run it again while it says "Still wai
 ```
 It downloads `results/sheet.jpg` (one frame every 2 s), `results/photos.jpg` (the photos), `results/log.txt` (photos used,
 length, sound level), `results/post.json` (title and description with the photo credits) and `results/final.mp4`.
-If the total is under 38 s or over 52 s, adjust the lines. Every new push of `episode.json` renders again.
+If the total is under 38 s or over 50 s, adjust the lines. Every new push of `episode.json` renders again.
 
 ## 5. Check before handing over
 

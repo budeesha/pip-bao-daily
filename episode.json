@@ -8,7 +8,7 @@
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa every Christmas Eve?",
+   "text": "Why does the military track Santa?",
    "card": 0
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake. The colonel played along!",
+   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
    "card": 1
   },
   {
@@ -28,17 +28,17 @@
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in a tiny North Carolina farm town.",
+   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood. Nice.",
+   "text": "Farm to Hollywood.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! That's milk, cream, sugar, eggs and spices.",
+   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
    "card": 3
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in a small Austrian church.",
+   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
    "card": 4
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts became the first humans to orbit the Moon!",
+   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
    "card": 5
   },
   {
@@ -105,7 +105,7 @@
     "then": 1955,
     "now": 2026,
     "top": "Tracking Santa",
-    "bottom": "It began with one wrong number"
+    "bottom": "It began with a wrong number"
    }
   },
   {
