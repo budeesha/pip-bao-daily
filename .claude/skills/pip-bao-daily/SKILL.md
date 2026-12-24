@@ -30,7 +30,7 @@ Use the `date` from `when.py`. Search the web and pick five facts for this calen
 - **At least 3 of the 5 must be American**, chosen from:
   - US history: American firsts, inventions, NASA missions, records, famous openings and launches;
   - a famous American birthday (actor, musician, athlete, inventor), (a photo only by the rules in step 3);
-  - a US "National Day" for that date, such as National Cookie Day. Check it on nationaldaycalendar.com or timeanddate.com and say it
+  - a US "National Day" for that date, such as National Cookie Day. Check it on timeanddate.com or dictionary.com and say it
     as "It's National ___ Day!";
   - US sport or pop culture tied to the date.
 - 1-2 facts can be global for variety: a world first, a space or nature event, a well-known holiday.
@@ -38,8 +38,8 @@ Use the `date` from `when.py`. Search the web and pick five facts for this calen
 
 Rules for every fact:
 - **Sites the scheduled run can open:** its network settings allow only a list of sites. Pick source pages from these:
-  wikipedia.org, nasa.gov, si.edu, loc.gov, archives.gov, nps.gov, britannica.com, history.com, timeanddate.com,
-  nationaldaycalendar.com, dictionary.com, guinnessworldrecords.com. If one is refused, use another from the list. Stop only
+  wikipedia.org, nasa.gov, si.edu, loc.gov, archives.gov, nps.gov, history.com, timeanddate.com,
+  dictionary.com, guinnessworldrecords.com. (britannica.com and nationaldaycalendar.com refuse automatic readers.) If one is refused, use another from the list. Stop only
   when all of them are refused, and then name the blocked sites in the report.
 - **Verified:** open at least one reliable source page (encyclopedia, museum, official body or major news site) and
   confirm the exact date, year and every number you say. Put the URLs in `sources`. A fact you can't confirm is
