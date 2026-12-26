@@ -115,8 +115,7 @@
      "focus": [
       0.5,
       0.25
-     ],
-     "when": "last"
+     ]
     }
    }
   },
@@ -161,10 +160,10 @@
     "photo": {
      "commons": "File:Kinara in Oakland YMCA lobby (4218085092).jpg",
      "caption": "A kinara in Oakland",
-     "shape": 0.95,
+     "shape": 0.85,
      "focus": [
       0.5,
-      0.5
+      0.03
      ]
     }
    }
