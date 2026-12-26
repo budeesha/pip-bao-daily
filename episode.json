@@ -1,71 +1,71 @@
 {
- "date": "2026-12-24",
- "slug": "pip-bao-2026-12-24",
+ "date": "2026-12-26",
+ "slug": "pip-bao-2026-12-26",
  "hook": [
-  "WHY TRACK",
-  "SANTA?"
+  "HOW MUCH FOR",
+  "BABE RUTH?"
  ],
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa?",
+   "text": "How much did the Yankees pay for Babe Ruth?",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Wait. They do what?",
+   "text": "More than my coffee?",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
+   "text": "Number one! In 1919, a record one hundred thousand dollars!",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Best wrong number ever.",
-   "card": 1
+   "text": "So much coffee.",
+   "card": 1,
+   "clip": "surprised"
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
+   "text": "Number two! Martin Cooper, born today in 1928, made the first handheld cell call!",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood.",
+   "text": "Please don't call me.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
+   "text": "Number three! Kwanzaa begins today! Families light seven candles, one a day.",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Any coffee in it?",
+   "text": "That's beautiful.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
+   "text": "Number four! In 1898, Marie and Pierre Curie announced a new element: radium!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "My kind of song.",
+   "text": "Brilliant pair.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
+   "text": "Number five! In 1924, Judy Garland, age two, made her official stage debut!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "Wow. All that way?!",
-   "card": 5,
-   "clip": "surprised"
+   "text": "At two, I napped.",
+   "card": 5
   },
   {
    "who": "pip",
@@ -75,7 +75,7 @@
   },
   {
    "who": "bao",
-   "text": "Merry Christmas. Good night.",
+   "text": "Back to bed. Good night.",
    "card": 6,
    "clip": "yawn"
   }
@@ -83,49 +83,61 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 24",
+   "year": "DEC 26",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
     "month": "DEC",
-    "day": "24",
+    "day": "26",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1955",
-   "title": "A wrong number finds Santa",
-   "color": "#E53935",
+   "year": "1919",
+   "title": "Yankees buy Babe Ruth",
+   "color": "#29B6F6",
    "scene": {
-    "template": "then_now",
-    "palette": "wine",
-    "icon": "star",
-    "then": 1955,
-    "now": 2026,
-    "top": "Tracking Santa",
-    "bottom": "It began with a wrong number"
+    "template": "counter",
+    "palette": "ocean",
+    "icon": "trophy",
+    "number": 100000,
+    "prefix": "$",
+    "commas": true,
+    "mid": "for one player",
+    "top": "Babe Ruth sold!",
+    "bottom": "Red Sox to Yankees, Dec 26, 1919",
+    "photo": {
+     "commons": "File:Babe Ruth by Paul Thompson, 1920.jpg",
+     "caption": "Babe Ruth, 1920",
+     "shape": 0.9,
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "when": "last"
+    }
    }
   },
   {
    "n": "2",
-   "year": "1922",
-   "title": "Ava Gardner is born",
+   "year": "1928",
+   "title": "Cell phone pioneer is born",
    "color": "#AB47BC",
    "scene": {
     "template": "icon_hero",
     "palette": "purple",
-    "icon": "film",
-    "top": "Born Dec 24, 1922",
-    "bottom": "Grabtown, North Carolina",
+    "icon": "radio",
+    "top": "Martin Cooper",
+    "bottom": "Born in Chicago, made the call in 1973",
     "photo": {
-     "commons": "File:Ava Gardner 1947.JPG",
-     "caption": "Ava Gardner, 1947",
-     "shape": 0.95,
+     "commons": "File:Motorola DynaTAC and Samsung Galaxy Note Edge.jpg",
+     "caption": "Early cell phone vs. new",
+     "shape": 1.3,
      "focus": [
       0.5,
-      0.1
+      0.5
      ]
     }
    }
@@ -133,26 +145,25 @@
   {
    "n": "3",
    "year": "EVERY YEAR",
-   "title": "National Eggnog Day",
-   "color": "#FFB300",
+   "title": "First day of Kwanzaa",
+   "color": "#43A047",
    "scene": {
     "template": "celebration",
-    "palette": "gold",
-    "icon": "heart",
+    "palette": "forest",
+    "icon": "star",
     "colors": [
-     "#FFFFFF",
      "#E53935",
+     "#43A047",
      "#FFD54F"
     ],
-    "top": "National Eggnog Day",
-    "mid": "CHEERS!",
-    "bottom": "Every December 24",
+    "top": "Happy Kwanzaa!",
+    "bottom": "December 26 to January 1",
     "photo": {
-     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
-     "caption": "A glass of eggnog",
-     "shape": 1.15,
+     "commons": "File:Kinara in Oakland YMCA lobby (4218085092).jpg",
+     "caption": "A kinara in Oakland",
+     "shape": 0.95,
      "focus": [
-      0.55,
+      0.5,
       0.5
      ]
     }
@@ -160,47 +171,45 @@
   },
   {
    "n": "4",
-   "year": "1818",
-   "title": "First “Silent Night”",
-   "color": "#43A047",
+   "year": "1898",
+   "title": "The Curies announce radium",
+   "color": "#FFB300",
    "scene": {
     "template": "icon_hero",
-    "palette": "forest",
-    "icon": "music",
-    "top": "“Silent Night”",
-    "bottom": "First sung in Oberndorf, Austria",
+    "palette": "gold",
+    "icon": "atom",
+    "top": "Radium!",
+    "bottom": "Announced in Paris, Dec 26, 1898",
     "photo": {
-     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
-     "caption": "Silent Night Chapel",
-     "shape": 1.15,
+     "commons": "File:Marie Curie c1920.jpg",
+     "caption": "Marie Curie, about 1920",
+     "shape": 0.9,
      "focus": [
-      0.4,
-      0.5
-     ],
-     "pip": "right"
+      0.5,
+      0.25
+     ]
     }
    }
   },
   {
    "n": "5",
-   "year": "1968",
-   "title": "First humans to orbit the Moon",
-   "color": "#29B6F6",
+   "year": "1924",
+   "title": "Judy Garland's stage debut",
+   "color": "#E53935",
    "scene": {
     "template": "icon_hero",
-    "palette": "space",
-    "icon": "rocket",
-    "top": "Apollo 8",
-    "bottom": "Christmas Eve 1968",
+    "palette": "wine",
+    "icon": "mic",
+    "top": "Judy Garland",
+    "bottom": "Grand Rapids, Minnesota",
     "photo": {
-     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
-     "caption": "Earthrise, Dec 24, 1968",
-     "shape": 1.2,
+     "commons": "File:Judy Garland-publicity.JPG",
+     "caption": "Judy Garland, 1939",
+     "shape": 0.9,
      "focus": [
-      0.65,
-      0.5
-     ],
-     "when": "last"
+      0.5,
+      0.25
+     ]
     }
    }
   },
@@ -213,16 +222,16 @@
   }
  ],
  "youtube": {
-  "title": "Why Does the Military Track Santa? 🎅🐧🐼 #shorts",
-  "description": "5 things about December 24: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
+  "title": "How Much Did the Yankees Pay for Babe Ruth? ⚾🐧🐼 #shorts",
+  "description": "5 things about December 26: the Yankees' record deal for Babe Ruth (1919), cell phone pioneer Martin Cooper's birthday (1928), the first day of Kwanzaa, the Curies announcing radium (1898) and Judy Garland's official stage debut at age two (1924).\n\n#onthisday #baberuth #kwanzaa #history #funfacts #shorts"
  },
  "sources": [
-  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
-  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
-  "https://timeanddate.com/holidays/fun/eggnog-day",
-  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
-  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
-  "https://www.nasa.gov/mission/apollo-8/",
-  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
+  "https://en.wikipedia.org/wiki/Babe_Ruth",
+  "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)",
+  "https://www.timeanddate.com/holidays/us/kwanzaa",
+  "https://en.wikipedia.org/wiki/Kwanzaa",
+  "https://en.wikipedia.org/wiki/Marie_Curie",
+  "https://en.wikipedia.org/wiki/Radium",
+  "https://www.history.com/this-day-in-history/december-26/judy-garland-first-performance"
  ]
 }
