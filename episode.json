@@ -1,69 +1,69 @@
 {
- "date": "2026-12-24",
- "slug": "pip-bao-2026-12-24",
+ "date": "2026-12-27",
+ "slug": "pip-bao-2026-12-27",
  "hook": [
-  "WHY TRACK",
-  "SANTA?"
+  "NAVY COPIED",
+  "A THEATER?"
  ],
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa?",
+   "text": "What did Navy ships borrow from a theater?",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Wait. They do what?",
+   "text": "The popcorn machine?",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
+   "text": "Number one! Stage elevators! Radio City opened in 1932, and aircraft carriers used its lift design.",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Best wrong number ever.",
+   "text": "Going up. Slowly, please.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
+   "text": "Number two! Jean Bartik, born in 1924, helped program ENIAC, a giant early computer!",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood.",
+   "text": "Smart lady.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
+   "text": "Number three! It's No Interruptions Day! Nobody should bother you.",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Any coffee in it?",
+   "text": "Pip. You're interrupting.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
+   "text": "Number four! In 1947, puppet show Howdy Doody premiered on NBC!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "My kind of song.",
+   "text": "Howdy. Good night.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
+   "text": "Number five! In 2004, a star's flare hit Earth, outdoing 150,000 years of sunshine!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "Wow. All that way?!",
+   "text": "Wow. I need sunglasses!",
    "card": 5,
    "clip": "surprised"
   },
@@ -75,7 +75,7 @@
   },
   {
    "who": "bao",
-   "text": "Merry Christmas. Good night.",
+   "text": "Do not disturb.",
    "card": 6,
    "clip": "yawn"
   }
@@ -83,125 +83,116 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 24",
+   "year": "DEC 27",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
     "month": "DEC",
-    "day": "24",
+    "day": "27",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1955",
-   "title": "A wrong number finds Santa",
+   "year": "1932",
+   "title": "Radio City Music Hall opens",
    "color": "#E53935",
    "scene": {
-    "template": "then_now",
+    "template": "icon_hero",
     "palette": "wine",
-    "icon": "star",
-    "then": 1955,
-    "now": 2026,
-    "top": "Tracking Santa",
-    "bottom": "It began with a wrong number"
+    "icon": "building",
+    "top": "Radio City opens",
+    "bottom": "New York City, Dec 27, 1932",
+    "photo": {
+     "commons": "File:Radio City Music Hall (51395756913).jpg",
+     "caption": "Radio City Music Hall",
+     "shape": 0.95,
+     "focus": [
+      0.3,
+      0.6
+     ]
+    }
    }
   },
   {
    "n": "2",
-   "year": "1922",
-   "title": "Ava Gardner is born",
-   "color": "#AB47BC",
+   "year": "1924",
+   "title": "Jean Bartik is born",
+   "color": "#29B6F6",
    "scene": {
     "template": "icon_hero",
-    "palette": "purple",
-    "icon": "film",
-    "top": "Born Dec 24, 1922",
-    "bottom": "Grabtown, North Carolina",
+    "palette": "ocean",
+    "icon": "bulb",
+    "top": "Jean Bartik",
+    "bottom": "Computer pioneer from Missouri",
     "photo": {
-     "commons": "File:Ava Gardner 1947.JPG",
-     "caption": "Ava Gardner, 1947",
-     "shape": 0.95,
+     "commons": "File:Two women operating ENIAC (full resolution).jpg",
+     "caption": "Bartik (left) and ENIAC",
+     "shape": 1.3,
      "focus": [
-      0.5,
-      0.1
-     ]
-    }
-   }
-  },
-  {
-   "n": "3",
-   "year": "EVERY YEAR",
-   "title": "National Eggnog Day",
-   "color": "#FFB300",
-   "scene": {
-    "template": "celebration",
-    "palette": "gold",
-    "icon": "heart",
-    "colors": [
-     "#FFFFFF",
-     "#E53935",
-     "#FFD54F"
-    ],
-    "top": "National Eggnog Day",
-    "mid": "CHEERS!",
-    "bottom": "Every December 24",
-    "photo": {
-     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
-     "caption": "A glass of eggnog",
-     "shape": 1.15,
-     "focus": [
-      0.55,
-      0.5
-     ]
-    }
-   }
-  },
-  {
-   "n": "4",
-   "year": "1818",
-   "title": "First “Silent Night”",
-   "color": "#43A047",
-   "scene": {
-    "template": "icon_hero",
-    "palette": "forest",
-    "icon": "music",
-    "top": "“Silent Night”",
-    "bottom": "First sung in Oberndorf, Austria",
-    "photo": {
-     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
-     "caption": "Silent Night Chapel",
-     "shape": 1.15,
-     "focus": [
-      0.4,
-      0.5
+      0.0,
+      0.3
      ],
      "pip": "right"
     }
    }
   },
   {
-   "n": "5",
-   "year": "1968",
-   "title": "First humans to orbit the Moon",
-   "color": "#29B6F6",
+   "n": "3",
+   "year": "EVERY YEAR",
+   "title": "No Interruptions Day",
+   "color": "#43A047",
+   "scene": {
+    "template": "celebration",
+    "palette": "forest",
+    "icon": "heart",
+    "colors": [
+     "#FFFFFF",
+     "#81C784",
+     "#FFD54F"
+    ],
+    "top": "No Interruptions Day",
+    "mid": "SHHH!",
+    "bottom": "Every December 27"
+   }
+  },
+  {
+   "n": "4",
+   "year": "1947",
+   "title": "Howdy Doody premieres",
+   "color": "#FFB300",
    "scene": {
     "template": "icon_hero",
-    "palette": "space",
-    "icon": "rocket",
-    "top": "Apollo 8",
-    "bottom": "Christmas Eve 1968",
+    "palette": "gold",
+    "icon": "star",
+    "top": "Howdy Doody",
+    "bottom": "On NBC from Dec 27, 1947",
     "photo": {
-     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
-     "caption": "Earthrise, Dec 24, 1968",
-     "shape": 1.2,
+     "commons": "File:Buffalo Bob Howdy Doody Flub a Dub circa 1949.JPG",
+     "caption": "Buffalo Bob and puppets",
+     "shape": 1.25,
      "focus": [
-      0.65,
-      0.5
-     ],
-     "when": "last"
+      0.5,
+      0.4
+     ]
     }
+   }
+  },
+  {
+   "n": "5",
+   "year": "2004",
+   "title": "A star's giant flare",
+   "color": "#AB47BC",
+   "scene": {
+    "template": "counter",
+    "palette": "space",
+    "icon": "star",
+    "number": 150000,
+    "commas": true,
+    "mid": "years of Sun energy",
+    "top": "Giant star flare",
+    "bottom": "Reached Earth Dec 27, 2004"
    }
   },
   {
@@ -213,16 +204,17 @@
   }
  ],
  "youtube": {
-  "title": "Why Does the Military Track Santa? 🎅🐧🐼 #shorts",
-  "description": "5 things about December 24: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
+  "title": "What Did Navy Ships Borrow From a Theater? 🎭🐧🐼 #shorts",
+  "description": "5 things about December 27: Radio City Music Hall opened with stage elevators whose design was later used in Navy aircraft carriers (1932), computer pioneer Jean Bartik's birthday (1924), No Interruptions Day, the premiere of Howdy Doody (1947) and a giant star flare that reached Earth (2004).\n\n#onthisday #history #funfacts #didyouknow #nyc #shorts"
  },
  "sources": [
-  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
-  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
-  "https://timeanddate.com/holidays/fun/eggnog-day",
-  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
-  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
-  "https://www.nasa.gov/mission/apollo-8/",
-  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
+  "https://www.history.com/this-day-in-history/december-27/radio-city-music-hall-opens",
+  "https://asme.org/topics-resources/content/a-stage-for-the-ages-at-radio-city",
+  "https://www.asme.org/about-asme/engineering-history/landmarks/217-radio-city-music-hall-hydraulically-actuated",
+  "https://en.wikipedia.org/wiki/Jean_Bartik",
+  "https://en.wikipedia.org/wiki/ENIAC",
+  "https://www.timeanddate.com/holidays/fun/no-interruptions-day",
+  "https://en.wikipedia.org/wiki/Howdy_Doody",
+  "https://www.nasa.gov/vision/universe/watchtheskies/swift_nsu_0205.html"
  ]
 }
