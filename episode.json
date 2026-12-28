@@ -13,7 +13,7 @@
   },
   {
    "who": "bao",
-   "text": "That's not his name?",
+   "text": "Wait. It's fake?",
    "card": 0
   },
   {
@@ -34,12 +34,12 @@
   },
   {
    "who": "bao",
-   "text": "I'll stick to coffee.",
+   "text": "Coffee, please.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's Card Playing Day! Grab some friends.",
+   "text": "Number three! It's Card Playing Day! Shuffle a deck with your family.",
    "card": 3
   },
   {
@@ -126,14 +126,14 @@
    "scene": {
     "template": "then_now",
     "palette": "rose",
-    "icon": "heart",
+    "icon": "bulb",
     "then": 1869,
     "now": 2026,
     "top": "Chewing gum patent",
     "bottom": "William Semple, Mount Vernon, Ohio",
     "photo": {
      "commons": "File:Pink chewing gum (20320076301).jpg",
-     "caption": "Modern gum (no chalk!)",
+     "caption": "Chewing gum today",
      "shape": 1.3,
      "focus": [
       0.5,
@@ -182,7 +182,7 @@
     "palette": "gold",
     "icon": "film",
     "top": "First paid show",
-    "bottom": "Lumière brothers, Paris, Dec 28, 1895",
+    "bottom": "Lumière brothers, Paris",
     "photo": {
      "commons": "File:Cinematographe Lumiere motion picture projector by Auguste & Louis Lumiere, placed on scale. (f137768b-1586-4c54-86ee-2ed02b5768ba).jpg",
      "caption": "Lumière movie projector",
