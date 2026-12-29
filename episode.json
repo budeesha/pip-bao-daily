@@ -1,69 +1,70 @@
 {
- "date": "2026-12-24",
- "slug": "pip-bao-2026-12-24",
+ "date": "2026-12-29",
+ "slug": "pip-bao-2026-12-29",
  "hook": [
-  "WHY TRACK",
-  "SANTA?"
+  "WHO INVENTED",
+  "NUGGETS?"
  ],
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa?",
+   "text": "Who invented the chicken nugget?",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Wait. They do what?",
+   "text": "Was it the chicken?",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
+   "text": "Number one! Professor Robert Baker, born in 1921! He never patented it.",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Best wrong number ever.",
+   "text": "All that dipping sauce.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
+   "text": "Number two! In 1845, Texas, once its own country, became the 28th state!",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood.",
+   "text": "Big move.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
+   "text": "Number three! It's Pepper Pot Day! A peppery Philadelphia soup with tripe.",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Any coffee in it?",
+   "text": "I'll stick to coffee.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
+   "text": "Number four! Charles Macintosh, born in 1766, invented the waterproof raincoat, using rubber!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "My kind of song.",
+   "text": "I just stay inside.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
-   "card": 5
+   "text": "Number five! In 1959, Richard Feynman dreamed of fitting an encyclopedia on a pinhead!",
+   "card": 5,
+   "say": "Number five! In 1959, Richard Fineman dreamed of fitting an encyclopedia on a pinhead!"
   },
   {
    "who": "bao",
-   "text": "Wow. All that way?!",
+   "text": "Wow. Tiny bedtime reading!",
    "card": 5,
    "clip": "surprised"
   },
@@ -75,7 +76,7 @@
   },
   {
    "who": "bao",
-   "text": "Merry Christmas. Good night.",
+   "text": "Nugget nap. Goodnight.",
    "card": 6,
    "clip": "yawn"
   }
@@ -83,49 +84,56 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 24",
+   "year": "DEC 29",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
     "month": "DEC",
-    "day": "24",
+    "day": "29",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1955",
-   "title": "A wrong number finds Santa",
-   "color": "#E53935",
+   "year": "1921",
+   "title": "The chicken nugget inventor is born",
+   "color": "#FFB300",
    "scene": {
-    "template": "then_now",
-    "palette": "wine",
-    "icon": "star",
-    "then": 1955,
-    "now": 2026,
-    "top": "Tracking Santa",
-    "bottom": "It began with a wrong number"
+    "template": "icon_hero",
+    "palette": "gold",
+    "icon": "bulb",
+    "top": "Robert C. Baker",
+    "bottom": "Cornell food scientist from New York",
+    "photo": {
+     "commons": "File:Chicken nuggets on a plate.jpg",
+     "caption": "Chicken nuggets",
+     "shape": 1.25,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
    }
   },
   {
    "n": "2",
-   "year": "1922",
-   "title": "Ava Gardner is born",
-   "color": "#AB47BC",
+   "year": "1845",
+   "title": "Texas becomes a state",
+   "color": "#E53935",
    "scene": {
     "template": "icon_hero",
-    "palette": "purple",
-    "icon": "film",
-    "top": "Born Dec 24, 1922",
-    "bottom": "Grabtown, North Carolina",
+    "palette": "sunset",
+    "icon": "star",
+    "top": "Hello, Texas!",
+    "bottom": "The 28th state, Dec 29, 1845",
     "photo": {
-     "commons": "File:Ava Gardner 1947.JPG",
-     "caption": "Ava Gardner, 1947",
-     "shape": 0.95,
+     "commons": "File:TexasStateCapitol-2010-01.JPG",
+     "caption": "Texas State Capitol",
+     "shape": 1.2,
      "focus": [
       0.5,
-      0.1
+      0.4
      ]
     }
    }
@@ -133,74 +141,72 @@
   {
    "n": "3",
    "year": "EVERY YEAR",
-   "title": "National Eggnog Day",
-   "color": "#FFB300",
+   "title": "Pepper Pot Day",
+   "color": "#43A047",
    "scene": {
     "template": "celebration",
-    "palette": "gold",
+    "palette": "forest",
     "icon": "heart",
     "colors": [
      "#FFFFFF",
      "#E53935",
      "#FFD54F"
     ],
-    "top": "National Eggnog Day",
-    "mid": "CHEERS!",
-    "bottom": "Every December 24",
+    "top": "Pepper Pot Day",
+    "mid": "SOUP'S ON!",
+    "bottom": "Every December 29",
     "photo": {
-     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
-     "caption": "A glass of eggnog",
-     "shape": 1.15,
+     "commons": "File:John Lewis Krimmel - A Scene in the Philadelphia Market (1811).jpg",
+     "caption": "Pepper pot seller, 1811",
+     "shape": 0.9,
      "focus": [
-      0.55,
-      0.5
+      0.5,
+      0.55
      ]
     }
    }
   },
   {
    "n": "4",
-   "year": "1818",
-   "title": "First “Silent Night”",
-   "color": "#43A047",
+   "year": "1766",
+   "title": "Charles Macintosh is born",
+   "color": "#29B6F6",
    "scene": {
     "template": "icon_hero",
-    "palette": "forest",
-    "icon": "music",
-    "top": "“Silent Night”",
-    "bottom": "First sung in Oberndorf, Austria",
+    "palette": "ocean",
+    "icon": "flower",
+    "top": "Raincoat inventor",
+    "bottom": "Born in Glasgow, Scotland",
     "photo": {
-     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
-     "caption": "Silent Night Chapel",
-     "shape": 1.15,
+     "commons": "File:Charles Macintosh.jpg",
+     "caption": "Macintosh, a portrait",
+     "shape": 0.9,
      "focus": [
-      0.4,
-      0.5
-     ],
-     "pip": "right"
+      0.55,
+      0.05
+     ]
     }
    }
   },
   {
    "n": "5",
-   "year": "1968",
-   "title": "First humans to orbit the Moon",
-   "color": "#29B6F6",
+   "year": "1959",
+   "title": "Feynman's tiny big idea",
+   "color": "#AB47BC",
    "scene": {
     "template": "icon_hero",
     "palette": "space",
-    "icon": "rocket",
-    "top": "Apollo 8",
-    "bottom": "Christmas Eve 1968",
+    "icon": "atom",
+    "top": "Think tiny!",
+    "bottom": "Feynman's talk at Caltech, Dec 29, 1959",
     "photo": {
-     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
-     "caption": "Earthrise, Dec 24, 1968",
-     "shape": 1.2,
+     "commons": "File:Richard Feynman Los Alamos ID badge.jpg",
+     "caption": "Feynman, 1940s",
+     "shape": 0.9,
      "focus": [
-      0.65,
-      0.5
-     ],
-     "when": "last"
+      0.45,
+      0.4
+     ]
     }
    }
   },
@@ -213,16 +219,17 @@
   }
  ],
  "youtube": {
-  "title": "Why Does the Military Track Santa? 🎅🐧🐼 #shorts",
-  "description": "5 things about December 24: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
+  "title": "Who Invented the Chicken Nugget? 🍗🐧🐼 #shorts",
+  "description": "5 things about December 29: chicken nugget inventor Robert C. Baker's birthday (1921), Texas becoming the 28th state (1845), Pepper Pot Day, raincoat inventor Charles Macintosh's birthday (1766) and Richard Feynman's famous talk about tiny technology (1959).\n\n#onthisday #texas #history #funfacts #didyouknow #shorts"
  },
  "sources": [
-  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
-  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
-  "https://timeanddate.com/holidays/fun/eggnog-day",
-  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
-  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
-  "https://www.nasa.gov/mission/apollo-8/",
-  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
+  "https://en.wikipedia.org/wiki/Robert_C._Baker",
+  "https://en.wikipedia.org/wiki/Chicken_nugget",
+  "https://www.history.com/this-day-in-history/december-29/texas-enters-the-union",
+  "https://en.wikipedia.org/wiki/Texas_annexation",
+  "https://www.timeanddate.com/holidays/fun/pepper-pot-day",
+  "https://en.wikipedia.org/wiki/Pepper_pot_soup",
+  "https://en.wikipedia.org/wiki/Charles_Macintosh",
+  "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"
  ]
 }
