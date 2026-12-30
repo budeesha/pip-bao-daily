@@ -1,69 +1,69 @@
 {
- "date": "2026-12-24",
- "slug": "pip-bao-2026-12-24",
+ "date": "2026-12-30",
+ "slug": "pip-bao-2026-12-30",
  "hook": [
-  "WHY TRACK",
-  "SANTA?"
+  "JUNGLE BOOK:",
+  "WRITTEN WHERE?"
  ],
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa?",
+   "text": "Where was The Jungle Book really written?",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Wait. They do what?",
+   "text": "Not a jungle?",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
+   "text": "Number one! Snowy Vermont! Author Rudyard Kipling was born in India in 1865.",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Best wrong number ever.",
+   "text": "Mowgli needed mittens.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
+   "text": "Number two! In 1940, Los Angeles dedicated the first freeway in the West!",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood.",
+   "text": "Traffic came later. Lots.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
+   "text": "Number three! It's Bacon Day! Two friends celebrated in 1997.",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Any coffee in it?",
+   "text": "Smells like morning.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
+   "text": "Number four! LeBron James and Tiger Woods share this birthday, nine years apart!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "My kind of song.",
+   "text": "One very sporty cake.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
+   "text": "Number five! In 1924, Edwin Hubble announced that ours isn't the only galaxy!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "Wow. All that way?!",
+   "text": "Wow. There are more?!",
    "card": 5,
    "clip": "surprised"
   },
@@ -75,7 +75,7 @@
   },
   {
    "who": "bao",
-   "text": "Merry Christmas. Good night.",
+   "text": "Too many stars. Goodnight.",
    "card": 6,
    "clip": "yawn"
   }
@@ -83,124 +83,123 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 24",
+   "year": "DEC 30",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
     "month": "DEC",
-    "day": "24",
+    "day": "30",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1955",
-   "title": "A wrong number finds Santa",
-   "color": "#E53935",
+   "year": "1865",
+   "title": "Rudyard Kipling is born",
+   "color": "#43A047",
    "scene": {
-    "template": "then_now",
-    "palette": "wine",
-    "icon": "star",
-    "then": 1955,
-    "now": 2026,
-    "top": "Tracking Santa",
-    "bottom": "It began with a wrong number"
+    "template": "icon_hero",
+    "palette": "forest",
+    "icon": "book",
+    "top": "The Jungle Book",
+    "bottom": "Started in Vermont, winter 1892",
+    "photo": {
+     "commons": "File:Rudyard Kipling in his study at Naulakha Dummerston VT circa 1895.jpg",
+     "caption": "Kipling in Vermont, 1895",
+     "shape": 0.95,
+     "focus": [
+      0.55,
+      0.3
+     ]
+    }
    }
   },
   {
    "n": "2",
-   "year": "1922",
-   "title": "Ava Gardner is born",
-   "color": "#AB47BC",
+   "year": "1940",
+   "title": "The West's first freeway",
+   "color": "#FFB300",
    "scene": {
-    "template": "icon_hero",
-    "palette": "purple",
-    "icon": "film",
-    "top": "Born Dec 24, 1922",
-    "bottom": "Grabtown, North Carolina",
+    "template": "then_now",
+    "palette": "sunset",
+    "icon": "building",
+    "then": 1940,
+    "now": 2026,
+    "top": "Arroyo Seco Parkway",
+    "bottom": "Los Angeles to Pasadena, California",
     "photo": {
-     "commons": "File:Ava Gardner 1947.JPG",
-     "caption": "Ava Gardner, 1947",
-     "shape": 0.95,
+     "commons": "File:ArroyoSecoPkwy(CA110)1940.jpg",
+     "caption": "The parkway in 1940",
+     "shape": 1.25,
      "focus": [
       0.5,
-      0.1
-     ]
+      0.7
+     ],
+     "when": "last"
     }
    }
   },
   {
    "n": "3",
    "year": "EVERY YEAR",
-   "title": "National Eggnog Day",
-   "color": "#FFB300",
+   "title": "Bacon Day",
+   "color": "#E53935",
    "scene": {
     "template": "celebration",
-    "palette": "gold",
+    "palette": "wine",
     "icon": "heart",
     "colors": [
      "#FFFFFF",
      "#E53935",
      "#FFD54F"
     ],
-    "top": "National Eggnog Day",
-    "mid": "CHEERS!",
-    "bottom": "Every December 24",
+    "top": "Bacon Day",
+    "mid": "SIZZLE!",
+    "bottom": "Every December 30",
     "photo": {
-     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
-     "caption": "A glass of eggnog",
-     "shape": 1.15,
+     "commons": "File:Bacon strips.jpg",
+     "caption": "Crispy bacon",
+     "shape": 1.25,
      "focus": [
-      0.55,
-      0.5
+      0.5,
+      0.6
      ]
     }
    }
   },
   {
    "n": "4",
-   "year": "1818",
-   "title": "First “Silent Night”",
-   "color": "#43A047",
+   "year": "1975 + 1984",
+   "title": "LeBron and Tiger share a birthday",
+   "color": "#29B6F6",
    "scene": {
     "template": "icon_hero",
-    "palette": "forest",
-    "icon": "music",
-    "top": "“Silent Night”",
-    "bottom": "First sung in Oberndorf, Austria",
-    "photo": {
-     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
-     "caption": "Silent Night Chapel",
-     "shape": 1.15,
-     "focus": [
-      0.4,
-      0.5
-     ],
-     "pip": "right"
-    }
+    "palette": "ocean",
+    "icon": "trophy",
+    "top": "Birthday champions",
+    "bottom": "Tiger Woods 1975, LeBron James 1984"
    }
   },
   {
    "n": "5",
-   "year": "1968",
-   "title": "First humans to orbit the Moon",
-   "color": "#29B6F6",
+   "year": "1924",
+   "title": "Hubble finds other galaxies",
+   "color": "#AB47BC",
    "scene": {
     "template": "icon_hero",
     "palette": "space",
-    "icon": "rocket",
-    "top": "Apollo 8",
-    "bottom": "Christmas Eve 1968",
+    "icon": "star",
+    "top": "Not the only galaxy!",
+    "bottom": "Edwin Hubble's news, Dec 30, 1924",
     "photo": {
-     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
-     "caption": "Earthrise, Dec 24, 1968",
-     "shape": 1.2,
+     "commons": "File:Andromeda galaxy 2023.jpg",
+     "caption": "The Andromeda galaxy",
+     "shape": 1.25,
      "focus": [
-      0.65,
+      0.5,
       0.5
-     ],
-     "when": "last"
+     ]
     }
    }
   },
@@ -213,16 +212,16 @@
   }
  ],
  "youtube": {
-  "title": "Why Does the Military Track Santa? 🎅🐧🐼 #shorts",
-  "description": "5 things about December 24: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
+  "title": "Where Was The Jungle Book Really Written? 📖🐧🐼 #shorts",
+  "description": "5 things about December 30: Rudyard Kipling's birthday (1865) and the snowy Vermont start of The Jungle Book, the first freeway in the West (1940), Bacon Day, the shared birthday of LeBron James and Tiger Woods, and Edwin Hubble's news of other galaxies (1924).\n\n#onthisday #baconday #history #funfacts #space #shorts"
  },
  "sources": [
-  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
-  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
-  "https://timeanddate.com/holidays/fun/eggnog-day",
-  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
-  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
-  "https://www.nasa.gov/mission/apollo-8/",
-  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
+  "https://blogs.loc.gov/loc/2016/06/rare-book-of-the-month-from-the-snows-of-vermont-comes-the-jungle-book/",
+  "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+  "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway",
+  "https://www.dictionary.com/e/pop-culture/national-bacon-day",
+  "https://en.wikipedia.org/wiki/LeBron_James",
+  "https://en.wikipedia.org/wiki/Tiger_Woods",
+  "https://science.nasa.gov/missions/hubble/anniversary-of-edwin-hubbles-great-discovery/"
  ]
 }
