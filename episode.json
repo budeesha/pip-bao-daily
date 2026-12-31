@@ -1,69 +1,70 @@
 {
- "date": "2026-12-24",
- "slug": "pip-bao-2026-12-24",
+ "date": "2026-12-31",
+ "slug": "pip-bao-2026-12-31",
  "hook": [
-  "WHY TRACK",
-  "SANTA?"
+  "WHY DROP",
+  "A BALL?"
  ],
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa?",
+   "text": "Why do we drop a ball on New Year's Eve?",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Wait. They do what?",
+   "text": "Butterfingers?",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
+   "text": "Number one! Fireworks were banned, so in 1907 Times Square dropped a glowing ball.",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Best wrong number ever.",
+   "text": "Quieter. Good.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
+   "text": "Number two! In 1879, Thomas Edison publicly showed off his light bulb.",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood.",
+   "text": "So he ruined bedtime.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
+   "text": "Number three! John Denver was born in 1943. Two states adopted his songs!",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Any coffee in it?",
+   "text": "Country roads. Long nap.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
+   "text": "Number four! In 2011, NASA's Ebb reached the Moon. Fourth graders named it!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "My kind of song.",
+   "text": "Best homework ever.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
-   "card": 5
+   "text": "Number five! In 1994, Kiribati islands skipped December 31 completely!",
+   "card": 5,
+   "say": "Number five! In 1994, Kiribass islands skipped December thirty-first completely!"
   },
   {
    "who": "bao",
-   "text": "Wow. All that way?!",
+   "text": "They skipped a day?!",
    "card": 5,
    "clip": "surprised"
   },
@@ -75,7 +76,7 @@
   },
   {
    "who": "bao",
-   "text": "Merry Christmas. Good night.",
+   "text": "Happy New Year. Good night.",
    "card": 6,
    "clip": "yawn"
   }
@@ -83,124 +84,122 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 24",
+   "year": "DEC 31",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
     "month": "DEC",
-    "day": "24",
+    "day": "31",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1955",
-   "title": "A wrong number finds Santa",
+   "year": "1907",
+   "title": "First Times Square ball drop",
    "color": "#E53935",
    "scene": {
-    "template": "then_now",
-    "palette": "wine",
-    "icon": "star",
-    "then": 1955,
-    "now": 2026,
-    "top": "Tracking Santa",
-    "bottom": "It began with a wrong number"
+    "template": "celebration",
+    "palette": "night",
+    "icon": "calendar",
+    "month": "DEC",
+    "day": "31",
+    "colors": [
+     "#FFFFFF",
+     "#FFD54F",
+     "#4CC3F0"
+    ],
+    "top": "First Ball Drop",
+    "bottom": "Times Square, New York, 1907",
+    "mid": "HAPPY NEW YEAR!",
+    "photo": {
+     "commons": "File:Constellation Ball at Times Square, 2026.jpg",
+     "caption": "The ball in 2026",
+     "shape": 1.2,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
    }
   },
   {
    "n": "2",
-   "year": "1922",
-   "title": "Ava Gardner is born",
-   "color": "#AB47BC",
+   "year": "1879",
+   "title": "Edison shows his light bulb",
+   "color": "#FFB300",
    "scene": {
     "template": "icon_hero",
-    "palette": "purple",
-    "icon": "film",
-    "top": "Born Dec 24, 1922",
-    "bottom": "Grabtown, North Carolina",
+    "palette": "gold",
+    "icon": "bulb",
+    "top": "Edison's Light Bulb",
+    "bottom": "Menlo Park, New Jersey, 1879",
     "photo": {
-     "commons": "File:Ava Gardner 1947.JPG",
-     "caption": "Ava Gardner, 1947",
+     "commons": "File:Thomas Edison2.jpg",
+     "caption": "Thomas Edison, c. 1922",
      "shape": 0.95,
      "focus": [
       0.5,
-      0.1
+      0.15
      ]
     }
    }
   },
   {
    "n": "3",
-   "year": "EVERY YEAR",
-   "title": "National Eggnog Day",
-   "color": "#FFB300",
+   "year": "1943",
+   "title": "John Denver is born",
+   "color": "#43A047",
    "scene": {
-    "template": "celebration",
-    "palette": "gold",
-    "icon": "heart",
-    "colors": [
-     "#FFFFFF",
-     "#E53935",
-     "#FFD54F"
-    ],
-    "top": "National Eggnog Day",
-    "mid": "CHEERS!",
-    "bottom": "Every December 24",
+    "template": "icon_hero",
+    "palette": "forest",
+    "icon": "music",
+    "top": "Born Dec 31, 1943",
+    "bottom": "Roswell, New Mexico",
     "photo": {
-     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
-     "caption": "A glass of eggnog",
-     "shape": 1.15,
+     "commons": "File:John Denver 1974.jpg",
+     "caption": "John Denver, 1974",
+     "shape": 0.95,
      "focus": [
-      0.55,
-      0.5
+      0.5,
+      0.2
      ]
     }
    }
   },
   {
    "n": "4",
-   "year": "1818",
-   "title": "First “Silent Night”",
-   "color": "#43A047",
-   "scene": {
-    "template": "icon_hero",
-    "palette": "forest",
-    "icon": "music",
-    "top": "“Silent Night”",
-    "bottom": "First sung in Oberndorf, Austria",
-    "photo": {
-     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
-     "caption": "Silent Night Chapel",
-     "shape": 1.15,
-     "focus": [
-      0.4,
-      0.5
-     ],
-     "pip": "right"
-    }
-   }
-  },
-  {
-   "n": "5",
-   "year": "1968",
-   "title": "First humans to orbit the Moon",
-   "color": "#29B6F6",
+   "year": "2011",
+   "title": "NASA's Ebb orbits the Moon",
+   "color": "#AB47BC",
    "scene": {
     "template": "icon_hero",
     "palette": "space",
     "icon": "rocket",
-    "top": "Apollo 8",
-    "bottom": "Christmas Eve 1968",
+    "top": "Ebb Orbits the Moon",
+    "bottom": "NASA GRAIL mission, Dec 31, 2011"
+   }
+  },
+  {
+   "n": "5",
+   "year": "1994",
+   "title": "Islands that skipped a day",
+   "color": "#29B6F6",
+   "scene": {
+    "template": "icon_hero",
+    "palette": "ocean",
+    "icon": "globe",
+    "top": "The Skipped Day",
+    "bottom": "Kiribati, Pacific Ocean, 1994",
     "photo": {
-     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
-     "caption": "Earthrise, Dec 24, 1968",
+     "commons": "File:Kiritimati-EO.jpg",
+     "caption": "Kiritimati, from space",
      "shape": 1.2,
      "focus": [
-      0.65,
+      0.5,
       0.5
-     ],
-     "when": "last"
+     ]
     }
    }
   },
@@ -213,16 +212,17 @@
   }
  ],
  "youtube": {
-  "title": "Why Does the Military Track Santa? 🎅🐧🐼 #shorts",
-  "description": "5 things about December 24: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
+  "title": "Why Do We Drop a Ball on New Year's Eve? 🎆🐧🐼 #shorts",
+  "description": "5 things about December 31: the first Times Square ball drop (1907), Thomas Edison's public light bulb demonstration (1879), John Denver's birthday (1943), NASA's Ebb spacecraft reaching the Moon's orbit (2011) and the Kiribati islands that skipped the day (1994).\n\n#onthisday #newyearseve #history #funfacts #nasa #shorts"
  },
  "sources": [
-  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
-  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
-  "https://timeanddate.com/holidays/fun/eggnog-day",
-  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
-  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
-  "https://www.nasa.gov/mission/apollo-8/",
-  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
+  "https://www.history.com/news/how-times-square-became-the-home-of-new-years-eve",
+  "https://en.wikipedia.org/wiki/Times_Square_Ball",
+  "https://www.history.com/this-day-in-history/december-31/edison-demonstrates-incandescent-light",
+  "https://en.wikipedia.org/wiki/John_Denver",
+  "https://science.nasa.gov/mission/grail/",
+  "https://en.wikipedia.org/wiki/GRAIL",
+  "https://en.wikipedia.org/wiki/International_Date_Line",
+  "https://en.wikipedia.org/wiki/Time_in_Kiribati"
  ]
 }
