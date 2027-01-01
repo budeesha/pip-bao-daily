@@ -1,69 +1,70 @@
 {
- "date": "2026-12-24",
- "slug": "pip-bao-2026-12-24",
+ "date": "2027-01-01",
+ "slug": "pip-bao-2027-01-01",
  "hook": [
-  "WHY TRACK",
-  "SANTA?"
+  "WHAT REPLACED",
+  "FOOTBALL?"
  ],
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa?",
+   "text": "What replaced football at the Rose Bowl?",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Wait. They do what?",
+   "text": "Please say naps.",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
-   "card": 1
+   "text": "Number one! Chariot and ostrich races! Michigan's 1902 win was too lopsided.",
+   "card": 1,
+   "say": "Number one! Chariot and ostrich races! Michigan's nineteen oh two win was too lopsided."
   },
   {
    "who": "bao",
-   "text": "Best wrong number ever.",
+   "text": "Ostriches can't tackle.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
+   "text": "Number two! In 1892, Ellis Island welcomed its first immigrant, teenager Annie Moore!",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood.",
+   "text": "Welcome, Annie.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
+   "text": "Number three! Today, 1931's Frankenstein movie becomes free for Americans to share!",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Any coffee in it?",
+   "text": "It's alive. And free.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
+   "text": "Number four! In 1983, computer networks switched to the language the internet still uses!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "My kind of song.",
+   "text": "Nobody's slept since.",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
+   "text": "Number five! In 2019, NASA flew past a space snowman, four billion miles away!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "Wow. All that way?!",
+   "text": "Wow. A space snowman?!",
    "card": 5,
    "clip": "surprised"
   },
@@ -75,7 +76,7 @@
   },
   {
    "who": "bao",
-   "text": "Merry Christmas. Good night.",
+   "text": "Happy New Year. Goodnight.",
    "card": 6,
    "clip": "yawn"
   }
@@ -83,121 +84,121 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 24",
+   "year": "JAN 1",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
-    "month": "DEC",
-    "day": "24",
+    "month": "JAN",
+    "day": "1",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1955",
-   "title": "A wrong number finds Santa",
+   "year": "1902",
+   "title": "The first Rose Bowl game",
    "color": "#E53935",
    "scene": {
-    "template": "then_now",
-    "palette": "wine",
-    "icon": "star",
-    "then": 1955,
-    "now": 2026,
-    "top": "Tracking Santa",
-    "bottom": "It began with a wrong number"
-   }
-  },
-  {
-   "n": "2",
-   "year": "1922",
-   "title": "Ava Gardner is born",
-   "color": "#AB47BC",
-   "scene": {
     "template": "icon_hero",
-    "palette": "purple",
-    "icon": "film",
-    "top": "Born Dec 24, 1922",
-    "bottom": "Grabtown, North Carolina",
+    "palette": "rose",
+    "icon": "ball",
+    "top": "First Rose Bowl: 1902",
+    "bottom": "Michigan 49, Stanford 0",
     "photo": {
-     "commons": "File:Ava Gardner 1947.JPG",
-     "caption": "Ava Gardner, 1947",
-     "shape": 0.95,
-     "focus": [
-      0.5,
-      0.1
-     ]
-    }
-   }
-  },
-  {
-   "n": "3",
-   "year": "EVERY YEAR",
-   "title": "National Eggnog Day",
-   "color": "#FFB300",
-   "scene": {
-    "template": "celebration",
-    "palette": "gold",
-    "icon": "heart",
-    "colors": [
-     "#FFFFFF",
-     "#E53935",
-     "#FFD54F"
-    ],
-    "top": "National Eggnog Day",
-    "mid": "CHEERS!",
-    "bottom": "Every December 24",
-    "photo": {
-     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
-     "caption": "A glass of eggnog",
-     "shape": 1.15,
-     "focus": [
-      0.55,
-      0.5
-     ]
-    }
-   }
-  },
-  {
-   "n": "4",
-   "year": "1818",
-   "title": "First “Silent Night”",
-   "color": "#43A047",
-   "scene": {
-    "template": "icon_hero",
-    "palette": "forest",
-    "icon": "music",
-    "top": "“Silent Night”",
-    "bottom": "First sung in Oberndorf, Austria",
-    "photo": {
-     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
-     "caption": "Silent Night Chapel",
-     "shape": 1.15,
+     "commons": "File:OstrichCartJacksonville1.jpg",
+     "caption": "Racing ostrich, Florida",
+     "shape": 1.35,
      "focus": [
       0.4,
-      0.5
+      0.3
      ],
      "pip": "right"
     }
    }
   },
   {
-   "n": "5",
-   "year": "1968",
-   "title": "First humans to orbit the Moon",
+   "n": "2",
+   "year": "1892",
+   "title": "Ellis Island opens",
    "color": "#29B6F6",
+   "scene": {
+    "template": "icon_hero",
+    "palette": "ocean",
+    "icon": "building",
+    "top": "Ellis Island opens",
+    "bottom": "New York Harbor, January 1, 1892",
+    "photo": {
+     "commons": "File:Ellis Island First Bldg Burnt 15-June-1897.jpg",
+     "caption": "Ellis Island, about 1896",
+     "shape": 1.25,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  {
+   "n": "3",
+   "year": "2027",
+   "title": "Frankenstein is free to share",
+   "color": "#43A047",
+   "scene": {
+    "template": "celebration",
+    "palette": "forest",
+    "icon": "film",
+    "colors": [
+     "#A5D6A7",
+     "#FFD54F",
+     "#FFFFFF"
+    ],
+    "top": "Public Domain Day",
+    "mid": "FREE TO SHARE!",
+    "bottom": "US movies and books from 1931"
+   }
+  },
+  {
+   "n": "4",
+   "year": "1983",
+   "title": "The internet's big switch",
+   "color": "#AB47BC",
+   "scene": {
+    "template": "then_now",
+    "palette": "purple",
+    "icon": "globe",
+    "then": 1983,
+    "now": 2027,
+    "top": "The internet’s switch",
+    "bottom": "ARPANET moved to TCP/IP",
+    "photo": {
+     "commons": "File:ARPANET first router 2.jpg",
+     "caption": "Early network computer",
+     "shape": 0.85,
+     "focus": [
+      0.5,
+      0.25
+     ]
+    }
+   }
+  },
+  {
+   "n": "5",
+   "year": "2019",
+   "title": "NASA meets a space snowman",
+   "color": "#FFB300",
    "scene": {
     "template": "icon_hero",
     "palette": "space",
     "icon": "rocket",
-    "top": "Apollo 8",
-    "bottom": "Christmas Eve 1968",
+    "top": "Arrokoth",
+    "bottom": "Farthest world ever visited",
     "photo": {
-     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
-     "caption": "Earthrise, Dec 24, 1968",
-     "shape": 1.2,
+     "commons": "File:UltimaThule-MVIC-color-20190318.jpg",
+     "caption": "Arrokoth, Jan 1, 2019",
+     "shape": 1.0,
      "focus": [
-      0.65,
+      0.5,
       0.5
      ],
      "when": "last"
@@ -213,16 +214,17 @@
   }
  ],
  "youtube": {
-  "title": "Why Does the Military Track Santa? 🎅🐧🐼 #shorts",
-  "description": "5 things about December 24: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
+  "title": "What Replaced Football at the Rose Bowl? 🏈🐧🐼 #shorts",
+  "description": "5 things about January 1: the first Rose Bowl game (1902) and the races that replaced it, the opening of Ellis Island (1892), Frankenstein (1931) entering the US public domain (2027), the internet's big switch to TCP/IP (1983) and NASA's New Horizons flying past Arrokoth (2019).\n\n#onthisday #newyearsday #rosebowl #history #funfacts #shorts"
  },
  "sources": [
-  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
-  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
-  "https://timeanddate.com/holidays/fun/eggnog-day",
-  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
-  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
-  "https://www.nasa.gov/mission/apollo-8/",
-  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
+  "https://blogs.loc.gov/headlinesandheroes/2022/12/1902-rose-bowl-first-college-bowl-game/",
+  "https://en.wikipedia.org/wiki/Rose_Bowl_Game",
+  "https://en.wikipedia.org/wiki/Ellis_Island",
+  "https://www.history.com/this-day-in-history/january-1",
+  "https://en.wikipedia.org/wiki/2027_in_public_domain",
+  "https://en.wikipedia.org/wiki/Internet_protocol_suite",
+  "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/",
+  "https://en.wikipedia.org/wiki/486958_Arrokoth"
  ]
 }
