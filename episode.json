@@ -102,7 +102,7 @@
    "scene": {
     "template": "icon_hero",
     "palette": "rose",
-    "icon": "ball",
+    "icon": "flower",
     "top": "First Rose Bowl: 1902",
     "bottom": "Michigan 49, Stanford 0",
     "photo": {
@@ -127,7 +127,7 @@
     "palette": "ocean",
     "icon": "building",
     "top": "Ellis Island opens",
-    "bottom": "New York Harbor, January 1, 1892",
+    "bottom": "New York Harbor, 1892",
     "photo": {
      "commons": "File:Ellis Island First Bldg Burnt 15-June-1897.jpg",
      "caption": "Ellis Island, about 1896",
