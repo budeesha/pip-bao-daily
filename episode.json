@@ -1,69 +1,69 @@
 {
- "date": "2026-12-24",
- "slug": "pip-bao-2026-12-24",
+ "date": "2027-01-02",
+ "slug": "pip-bao-2027-01-02",
  "hook": [
-  "WHY TRACK",
-  "SANTA?"
+  "WHICH RIVER",
+  "RUNS BACKWARD?"
  ],
  "lines": [
   {
    "who": "pip",
-   "text": "Why does the military track Santa?",
+   "text": "Which big-city river runs backward?",
    "card": 0
   },
   {
    "who": "bao",
-   "text": "Wait. They do what?",
+   "text": "On purpose?",
    "card": 0
   },
   {
    "who": "pip",
-   "text": "Number one! In 1955, a kid calling Santa reached a military base by mistake!",
+   "text": "Number one! Chicago's! A canal reversed it in 1900.",
    "card": 1
   },
   {
    "who": "bao",
-   "text": "Best wrong number ever.",
+   "text": "Nobody asked the fish.",
    "card": 1
   },
   {
    "who": "pip",
-   "text": "Number two! Movie star Ava Gardner was born in 1922, in tiny Grabtown, North Carolina.",
+   "text": "Number two! It's Science Fiction Day! Author Isaac Asimov coined the word robotics!",
    "card": 2
   },
   {
    "who": "bao",
-   "text": "Farm to Hollywood.",
+   "text": "Robot, bring coffee.",
    "card": 2
   },
   {
    "who": "pip",
-   "text": "Number three! It's National Eggnog Day! Milk, cream, sugar and eggs.",
+   "text": "Number three! In 1788, Georgia became the fourth state! It's named after a king!",
    "card": 3
   },
   {
    "who": "bao",
-   "text": "Any coffee in it?",
+   "text": "King George. Makes sense.",
    "card": 3
   },
   {
    "who": "pip",
-   "text": "Number four! Silent Night was first sung in 1818, in Austria.",
+   "text": "Number four! Tonight, Earth is three million miles closer to the Sun than in July!",
    "card": 4
   },
   {
    "who": "bao",
-   "text": "My kind of song.",
+   "text": "Then why am I cold?",
    "card": 4
   },
   {
    "who": "pip",
-   "text": "Number five! In 1968, Apollo 8 astronauts first orbited the Moon!",
+   "text": "Number five! In 2004, NASA's Stardust flew past a comet and caught its dust!",
    "card": 5
   },
   {
    "who": "bao",
-   "text": "Wow. All that way?!",
+   "text": "Wow. Dusting a comet?!",
    "card": 5,
    "clip": "surprised"
   },
@@ -75,7 +75,7 @@
   },
   {
    "who": "bao",
-   "text": "Merry Christmas. Good night.",
+   "text": "Flowing to bed.",
    "card": 6,
    "clip": "yawn"
   }
@@ -83,76 +83,83 @@
  "cards": [
   {
    "n": "",
-   "year": "DEC 24",
+   "year": "JAN 2",
    "title": "5 things about today",
    "color": "#FF7043",
    "scene": {
     "template": "calendar",
-    "month": "DEC",
-    "day": "24",
+    "month": "JAN",
+    "day": "2",
     "bottom": "5 things about today"
    }
   },
   {
    "n": "1",
-   "year": "1955",
-   "title": "A wrong number finds Santa",
-   "color": "#E53935",
+   "year": "1900",
+   "title": "Chicago reverses its river",
+   "color": "#29B6F6",
    "scene": {
-    "template": "then_now",
-    "palette": "wine",
-    "icon": "star",
-    "then": 1955,
-    "now": 2026,
-    "top": "Tracking Santa",
-    "bottom": "It began with a wrong number"
+    "template": "icon_hero",
+    "palette": "ocean",
+    "icon": "building",
+    "top": "Chicago River",
+    "bottom": "Canal opened January 2, 1900",
+    "photo": {
+     "commons": "File:Chicago Riverwalk (51556708640).jpg",
+     "caption": "Chicago River today",
+     "shape": 1.25,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
    }
   },
   {
    "n": "2",
-   "year": "1922",
-   "title": "Ava Gardner is born",
+   "year": "EVERY YEAR",
+   "title": "National Science Fiction Day",
    "color": "#AB47BC",
    "scene": {
-    "template": "icon_hero",
+    "template": "celebration",
     "palette": "purple",
-    "icon": "film",
-    "top": "Born Dec 24, 1922",
-    "bottom": "Grabtown, North Carolina",
+    "icon": "book",
+    "colors": [
+     "#FFFFFF",
+     "#4CC3F0",
+     "#FFD54F"
+    ],
+    "top": "Science Fiction Day",
+    "mid": "HELLO, ROBOTS!",
+    "bottom": "On Isaac Asimov's official birthday",
     "photo": {
-     "commons": "File:Ava Gardner 1947.JPG",
-     "caption": "Ava Gardner, 1947",
-     "shape": 0.95,
+     "commons": "File:Isaac.Asimov01.jpg",
+     "caption": "Isaac Asimov, 1950s",
+     "shape": 0.9,
      "focus": [
       0.5,
-      0.1
+      0.25
      ]
     }
    }
   },
   {
    "n": "3",
-   "year": "EVERY YEAR",
-   "title": "National Eggnog Day",
+   "year": "1788",
+   "title": "Georgia becomes a state",
    "color": "#FFB300",
    "scene": {
-    "template": "celebration",
-    "palette": "gold",
-    "icon": "heart",
-    "colors": [
-     "#FFFFFF",
-     "#E53935",
-     "#FFD54F"
-    ],
-    "top": "National Eggnog Day",
-    "mid": "CHEERS!",
-    "bottom": "Every December 24",
+    "template": "icon_hero",
+    "palette": "sunset",
+    "icon": "star",
+    "top": "Hello, Georgia!",
+    "bottom": "The 4th state, January 2, 1788",
     "photo": {
-     "commons": "File:Glass of eggnog with cinnamon 32.jpg",
-     "caption": "A glass of eggnog",
-     "shape": 1.15,
+     "commons": "File:Autumn Red peaches.jpg",
+     "caption": "The Peach State",
+     "shape": 1.25,
      "focus": [
-      0.55,
+      0.5,
       0.5
      ]
     }
@@ -160,47 +167,46 @@
   },
   {
    "n": "4",
-   "year": "1818",
-   "title": "First “Silent Night”",
+   "year": "2027",
+   "title": "Earth is closest to the Sun",
    "color": "#43A047",
    "scene": {
     "template": "icon_hero",
-    "palette": "forest",
-    "icon": "music",
-    "top": "“Silent Night”",
-    "bottom": "First sung in Oberndorf, Austria",
+    "palette": "teal",
+    "icon": "globe",
+    "top": "Closest to the Sun",
+    "bottom": "Tonight: 91.4 million miles away",
     "photo": {
-     "commons": "File:Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG",
-     "caption": "Silent Night Chapel",
-     "shape": 1.15,
+     "commons": "File:The Blue Marble (remastered).jpg",
+     "caption": "Earth, from Apollo 17",
+     "shape": 1.0,
      "focus": [
-      0.4,
+      0.5,
       0.5
      ],
-     "pip": "right"
+     "when": "last"
     }
    }
   },
   {
    "n": "5",
-   "year": "1968",
-   "title": "First humans to orbit the Moon",
-   "color": "#29B6F6",
+   "year": "2004",
+   "title": "NASA catches comet dust",
+   "color": "#E53935",
    "scene": {
     "template": "icon_hero",
     "palette": "space",
     "icon": "rocket",
-    "top": "Apollo 8",
-    "bottom": "Christmas Eve 1968",
+    "top": "NASA's Stardust",
+    "bottom": "Comet Wild 2, January 2, 2004",
     "photo": {
-     "commons": "File:NASA-Apollo8-Dec24-Earthrise-b.jpg",
-     "caption": "Earthrise, Dec 24, 1968",
-     "shape": 1.2,
+     "commons": "File:Comet Wild2.jpg",
+     "caption": "Comet Wild 2",
+     "shape": 1.0,
      "focus": [
-      0.65,
+      0.5,
       0.5
-     ],
-     "when": "last"
+     ]
     }
    }
   },
@@ -213,16 +219,17 @@
   }
  ],
  "youtube": {
-  "title": "Why Does the Military Track Santa? 🎅🐧🐼 #shorts",
-  "description": "5 things about December 24: how tracking Santa began with a wrong number (1955), Ava Gardner's birthday (1922), National Eggnog Day, the first “Silent Night” (1818) and Apollo 8 orbiting the Moon (1968).\n\n#onthisday #christmaseve #history #funfacts #nasa #shorts"
+  "title": "Which Big-City River Runs Backward? 🌊🐧🐼 #shorts",
+  "description": "5 things about January 2: the canal that reversed the Chicago River (1900), National Science Fiction Day on Isaac Asimov's official birthday, Georgia becoming the fourth state (1788), Earth's closest point to the Sun in 2027 and NASA's Stardust spacecraft catching comet dust (2004).\n\n#onthisday #chicago #history #funfacts #nasa #shorts"
  },
  "sources": [
-  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
-  "https://www.dncr.nc.gov/blog/2016/12/24/ava-gardner-born",
-  "https://timeanddate.com/holidays/fun/eggnog-day",
-  "https://www.dictionary.com/e/pop-culture/national-eggnog-day",
-  "https://www.cbc.ca/radio/q/blog/silent-night-turns-200-fascinating-facts-about-the-beloved-christmas-carol-1.4950242",
-  "https://www.nasa.gov/mission/apollo-8/",
-  "https://www.nasa.gov/image-feature/apollo-8-earthrise"
+  "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal",
+  "https://en.wikipedia.org/wiki/Chicago_River",
+  "https://www.timeanddate.com/holidays/fun/science-fiction-day",
+  "https://en.wikipedia.org/wiki/Isaac_Asimov",
+  "https://www.history.com/this-day-in-history/january-2/georgia-enters-the-union",
+  "https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+  "https://science.nasa.gov/mission/stardust/",
+  "https://en.wikipedia.org/wiki/Stardust_(spacecraft)"
  ]
 }
